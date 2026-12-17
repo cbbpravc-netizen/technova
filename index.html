@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TechNova: criação de sites modernos e profissionais para pequenos negócios.">
+<title>TechNova | Sites profissionais</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #070b14;
+  color: #f4f7ff;
+}
+
+header {
+  background: #0b1220;
+  border-bottom: 1px solid #142d4c;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #21c8ff;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.aba {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #aab9ce;
+  padding: 10px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.aba:hover,
+.aba.ativa {
+  color: #21c8ff;
+  border-color: #168bc2;
+  background: #10263b;
+}
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 7%;
+  min-height: 75vh;
+}
+
+.pagina {
+  display: none;
+  animation: aparecer .35s ease;
+}
+
+.pagina.ativa {
+  display: block;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 10px;
+}
+
+.tag {
+  display: inline-block;
+  color: #21c8ff;
+  border: 1px solid #12618c;
+  background: #0c2033;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: clamp(34px, 7vw, 58px);
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+h1 span,
+.destaque {
+  color: #21c8ff;
+}
+
+.hero p {
+  color: #aab9ce;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.botao {
+  display: inline-block;
+  background: #08aeea;
+  color: #06111c;
+  padding: 14px 23px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: .3s;
+}
+
+.botao:hover {
+  background: #55d6ff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px #08aeea55;
+}
+
+.titulo {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  color: #aab9ce;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #0d1728;
+  border: 1px solid #193653;
+  padding: 24px;
+  border-radius: 13px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: #21c8ff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #008dcc18;
+}
+
+.card h3 {
+  color: #21c8ff;
+  font-size: 19px;
+  margin-bottom: 13px;
+}
+
+.card p {
+  color: #aab9ce;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.preco {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 18px 0 5px;
+}
+
+.preco small {
+  color: #8ca2bb;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.etiqueta {
+  color: #21c8ff;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.lista {
+  list-style: none;
+  margin-top: 17px;
+}
+
+.lista li {
+  color: #c0cede;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.lista li::before {
+  content: "✓ ";
+  color: #21c8ff;
+}
+
+.bloco {
+  background: linear-gradient(120deg, #0c2033, #10182b);
+  border: 1px solid #17476b;
+  border-radius: 14px;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+.bloco h2 {
+  margin-bottom: 12px;
+  color: #21c8ff;
+}
+
+.bloco p {
+  color: #b5c5d9;
+  line-height: 1.7;
+}
+
+form {
+  max-width: 600px;
+  display: grid;
+  gap: 15px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #25415f;
+  background: #0d1728;
+  color: white;
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #21c8ff;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+form .botao {
+  margin-top: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #71859e;
+  border-top: 1px solid #142d4c;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    padding: 18px 5%;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .aba {
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  main {
+    padding: 30px 5%;
+  }
+
+  .hero {
+    padding: 45px 5px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">TECH<span>NOVA</span></div>
+
+  <nav id="nav">
+    <button class="aba ativa" data-page="inicio">Início</button>
+    <button class="aba" data-page="servicos">Serviços</button>
+    <button class="aba" data-page="precos">Preços</button>
+    <button class="aba" data-page="sobre">Sobre</button>
+    <button class="aba" data-page="contato">Contato</button>
+  </nav>
+</header>
+
+<main>
+
+<section class="pagina ativa" id="inicio">
+  <div class="hero">
+    <span class="tag">TECNOLOGIA • DESIGN • RESULTADOS</span>
+
+    <h1>Seu negócio merece uma presença <span>digital profissional.</span></h1>
+
+    <p>
+      Criamos sites modernos, rápidos e adaptados para celulares.
+      Apresente seus serviços, conquiste clientes e fortaleça sua marca na internet.
+    </p>
+
+    <button class="botao" data-go="servicos">
+      Conhecer serviços
+    </button>
+  </div>
+
+  <div class="grade">
+    <div class="card">
+      <h3>Design moderno</h3>
+      <p>Visual profissional e personalizado para destacar sua empresa.</p>
+    </div>
+
+    <div class="card">
+      <h3>Responsividade</h3>
+      <p>Sites preparados para celulares, tablets e computadores.</p>
+    </div>
+
+    <div class="card">
+      <h3>Preço acessível</h3>
+      <p>Soluções digitais com valores pensados para pequenos negócios.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pagina" id="servicos">
+  <h2 class="titulo">Nossos <span class="destaque">serviços</span></h2>
+  <p class="subtitulo">Soluções digitais para diferentes tipos de negócio.</p>
+
+  <div class="grade">
+    <div class="card">
+      <h3>Landing pages</h3>
+      <p>Páginas de apresentação focadas em divulgar um produto ou serviço.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sites institucionais</h3>
+      <p>Apresente sua empresa, equipe, serviços e informações de contato.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sites para barbearias</h3>
+      <p>Divulgação de cortes, preços, localização e agendamento.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sites para restaurantes</h3>
+      <p>Cardápio digital, fotos, localização e pedidos por WhatsApp.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sites para salões</h3>
+      <p>Galeria de trabalhos, serviços e solicitação de horários.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sites para oficinas</h3>
+      <p>Apresentação dos serviços e pedidos de orçamento.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lojas virtuais</h3>
+      <p>Catálogo de produtos, categorias e opções de compra.</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfólios</h3>
+      <p>Apresente seus trabalhos, habilidades e experiência profissional.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pagina" id="precos">
+  <h2 class="titulo">Planos e <span class="destaque">preços</span></h2>
+  <p class="subtitulo">Valores iniciais para projetos personalizados.</p>
+
+  <div class="grade">
+
+    <div class="card">
+      <h3>Landing page</h3>
+      <p>Página única de apresentação.</p>
+      <div class="preco">R$ 100–150</div>
+      <ul class="lista">
+        <li>Design personalizado</li>
+        <li>Adaptação para celular</li>
+        <li>Botão de contato</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Site institucional</h3>
+      <p>Presença digital para empresas.</p>
+      <div class="preco">R$ 150–300</div>
+      <ul class="lista">
+        <li>Até 4 seções</li>
+        <li>Apresentação da empresa</li>
+        <li>Contato e localização</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Barbearia</h3>
+      <p>Site para barbearias e barbeiros.</p>
+      <div class="preco">R$ 200–400</div>
+      <ul class="lista">
+        <li>Lista de serviços</li>
+        <li>Tabela de preços</li>
+        <li>Agendamento por WhatsApp</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Restaurante</h3>
+      <p>Apresente seu cardápio online.</p>
+      <div class="preco">R$ 350–400</div>
+      <ul class="lista">
+        <li>Cardápio digital</li>
+        <li>Fotos dos produtos</li>
+        <li>Pedidos por WhatsApp</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Salão de beleza</h3>
+      <p>Divulgue seus serviços.</p>
+      <div class="preco">R$ 200–400</div>
+      <ul class="lista">
+        <li>Galeria de fotos</li>
+        <li>Lista de serviços</li>
+        <li>Agendamento</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Oficina</h3>
+      <p>Site para oficinas e mecânicos.</p>
+      <div class="preco">R$ 200–400</div>
+      <ul class="lista">
+        <li>Serviços oferecidos</li>
+        <li>Localização</li>
+        <li>Pedido de orçamento</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Loja virtual</h3>
+      <p>Catálogo digital para produtos.</p>
+      <div class="preco">R$ 400–600</div>
+      <ul class="lista">
+        <li>Vitrine de produtos</li>
+        <li>Categorias</li>
+        <li>Contato para compras</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Portfólio</h3>
+      <p>Apresente seus projetos.</p>
+      <div class="preco">R$ 150–200</div>
+      <ul class="lista">
+        <li>Apresentação pessoal</li>
+        <li>Galeria de projetos</li>
+        <li>Contato profissional</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="bloco">
+    <h2>Serviços adicionais</h2>
+    <ul class="lista">
+      <li>Alteração de textos e imagens: R$ 30–60</li>
+      <li>Adicionar uma página: R$ 40–70</li>
+      <li>Formulário funcional: R$ 50–90</li>
+      <li>Integração com WhatsApp: R$ 30–50</li>
+      <li>Atualizações mensais: R$ 50–110</li>
+      <li>Manutenção mensal: R$ 80–120</li>
+    </ul>
+  </div>
+
+  <p class="subtitulo" style="margin-top:20px">
+    Os valores são estimativas iniciais. O orçamento final depende da quantidade
+    de páginas, funcionalidades e complexidade do projeto. Domínio, hospedagem
+    e serviços pagos podem ter custos separados.
+  </p>
+</section>
+
+<section class="pagina" id="sobre">
+  <h2 class="titulo">Sobre a <span class="destaque">TechNova</span></h2>
+
+  <div class="bloco">
+    <h2>Transformando ideias em presença digital.</h2>
+    <p>
+      A TechNova é uma marca de criação de sites com foco em soluções digitais
+      acessíveis para pequenos negócios e profissionais.
+      Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas
+      às necessidades de cada projeto.
+    </p>
+  </div>
+
+  <div class="grade" style="margin-top:20px">
+    <div class="card">
+      <h3>Nosso foco</h3>
+      <p>Design, funcionalidade e boa experiência em dispositivos móveis.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nossa proposta</h3>
+      <p>Facilitar a entrada de pequenos negócios no ambiente digital.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pagina" id="contato">
+  <h2 class="titulo">Vamos criar seu <span class="destaque">site?</span></h2>
+  <p class="subtitulo">Conte um pouco sobre o projeto que você deseja desenvolver.</p>
+
+  <form id="formContato">
+    <input type="text" id="nome" placeholder="Seu nome" required>
+    <input type="email" id="email" placeholder="Seu e-mail" required>
+
+    <select id="projeto" required>
+      <option value="">Selecione o tipo de projeto</option>
+      <option>Landing page</option>
+      <option>Site institucional</option>
+      <option>Barbearia</option>
+      <option>Restaurante</option>
+      <option>Salão de beleza</option>
+      <option>Oficina</option>
+      <option>Loja virtual</option>
+      <option>Portfólio</option>
+      <option>Outro</option>
+    </select>
+
+    <textarea id="mensagem" placeholder="Descreva o que você precisa..." required></textarea>
+
+    <button class="botao" type="submit">Preparar solicitação</button>
+  </form>
+
+  <p class="subtitulo" style="margin-top:20px">
+    Ao enviar, o site preparará uma mensagem para você revisar.
+    O formulário ainda precisa ser conectado a um canal de recebimento.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 TechNova — Criação de sites e soluções digitais.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
