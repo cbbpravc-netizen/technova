@@ -1,214 +1,127 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TechNova: criação de sites modernos e profissionais para pequenos negócios.">
-<meta name="theme-color" content="#080610">
-<title>TechNova | Sites profissionais</title>
-
+<title>Feliz Natal, Rayssa ❤️</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-html{scroll-behavior:smooth}
-body{background:#07060d;color:#f4f2fa}
-header{background:#0b0913;border-bottom:1px solid #382052;padding:12px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
-.logo{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
-.logo img{display:block;width:230px;height:62px;object-fit:contain}
-nav{display:flex;gap:8px;flex-wrap:wrap}
-.aba{background:transparent;border:1px solid transparent;color:#b9adc9;padding:10px 13px;border-radius:8px;cursor:pointer;transition:.3s}
-.aba:hover,.aba.ativa{color:#c084fc;border-color:#7e22ce;background:#21132f}
-main{width:100%;max-width:1200px;margin:auto;padding:45px 7%;min-height:75vh}
-.pagina{display:none;animation:aparecer .35s ease}
-.pagina.ativa{display:block}
-@keyframes aparecer{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.hero{text-align:center;padding:65px 10px}
-.tag{display:inline-block;color:#c084fc;border:1px solid #7134a6;background:#1b1028;padding:8px 15px;border-radius:30px;font-size:13px;margin-bottom:22px}
-h1{font-size:clamp(34px,7vw,58px);line-height:1.12;margin-bottom:20px}
-h1 span,.destaque{color:#b45cff}
-.hero p{color:#b9adc9;max-width:650px;margin:auto;line-height:1.7;font-size:17px}
-.botao{display:inline-block;background:#8b5cf6;color:#fff;padding:14px 23px;border-radius:8px;text-decoration:none;border:none;font-weight:bold;cursor:pointer;margin-top:25px;transition:.3s}
-.botao:hover{background:#a855f7;transform:translateY(-3px);box-shadow:0 5px 25px #8b5cf655}
-.titulo{font-size:32px;margin-bottom:12px}
-.subtitulo{color:#b9adc9;line-height:1.6;margin-bottom:30px}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#100d1b;border:1px solid #382052;padding:24px;border-radius:13px;transition:.3s}
-.card:hover{border-color:#a855f7;transform:translateY(-4px);box-shadow:0 8px 25px #8b5cf618}
-.card h3{color:#c084fc;font-size:19px;margin-bottom:13px}
-.card p{color:#b9adc9;line-height:1.6;font-size:14px}
-.preco{color:white;font-size:25px;font-weight:bold;margin:18px 0 5px}
-.preco small{color:#a99ab9;font-size:13px;font-weight:normal}
-.etiqueta{color:#c084fc;font-size:12px;margin-top:8px}
-.lista{list-style:none;margin-top:17px}
-.lista li{color:#c9bfd5;margin:10px 0;font-size:14px}
-.lista li::before{content:"✓ ";color:#c084fc}
-.bloco{background:linear-gradient(120deg,#1b1028,#100d1b);border:1px solid #542878;border-radius:14px;padding:30px;margin-top:30px}
-.bloco h2{margin-bottom:12px;color:#c084fc}
-.bloco p{color:#c3b8d1;line-height:1.7}
-form{max-width:600px;display:grid;gap:15px}
-input,textarea,select{width:100%;padding:14px;border-radius:8px;border:1px solid #49305f;background:#100d1b;color:white;outline:none}
-input:focus,textarea:focus,select:focus{border-color:#a855f7}
-textarea{min-height:120px;resize:vertical}
-form .botao{margin-top:0}
-footer{text-align:center;padding:25px;color:#8f829e;border-top:1px solid #382052;font-size:13px}
-
-@media(max-width:600px){
-header{justify-content:center;padding:12px 5%}
-.logo img{width:205px;height:55px}
-nav{justify-content:center}
-.aba{padding:9px;font-size:12px}
-main{padding:30px 5%}
-.hero{padding:45px 5px}
-}
+@import url('https://googleapis.com');
+:root { --vermelho: #8b0000; --dourado: #f1c40f; --creme: #fdfbf7; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background: radial-gradient(circle at top, #5e0b0b, #2c0404); color: var(--creme); overflow-x: hidden; min-height: 100vh; }
+.snowflake { position: fixed; top: -10px; color: #fff; user-select: none; z-index: 1000; pointer-events: none; animation: fall linear infinite; }
+@keyframes fall { to { transform: translateY(105vh); } }
+header { text-align: center; padding: 50px 20px 20px; }
+header h1 { font-family: 'Great Vibes', cursive; font-size: 3.8rem; color: var(--dourado); text-shadow: 2px 2px 8px rgba(0,0,0,0.6); }
+header p { font-size: 1.05rem; font-weight: 300; max-width: 600px; margin: 10px auto 0; color: #f5e6e6; }
+.timer-section { max-width: 800px; margin: 25px auto; padding: 20px; background: rgba(0,0,0,0.35); border: 1px solid rgba(241,196,15,0.4); border-radius: 16px; text-align: center; }
+.timer-title { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 2px; color: var(--dourado); margin-bottom: 15px; font-weight: 600; }
+.timer-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.timer-box { background: rgba(139,0,0,0.6); border: 1px solid rgba(241,196,15,0.3); padding: 12px 5px; border-radius: 10px; }
+.timer-box span { display: block; font-size: 1.6rem; font-weight: 600; color: #fff; }
+.timer-box small { font-size: 0.7rem; color: #f5e6e6; text-transform: uppercase; }
+.timer-sub { margin-top: 12px; font-size: 0.85rem; color: #d4a5a5; }
+.gallery { max-width: 1100px; margin: 30px auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+.polaroid { background: #fff; padding: 12px 12px 35px; border-radius: 4px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; color: #333; transition: 0.3s; }
+.polaroid:nth-child(odd) { transform: rotate(-2deg); }
+.polaroid:nth-child(even) { transform: rotate(2deg); }
+.polaroid:hover { transform: scale(1.04) rotate(0deg); }
+.polaroid img { width: 100%; height: 300px; object-fit: cover; border-radius: 2px; background: #eee; }
+.polaroid p { font-family: 'Great Vibes', cursive; font-size: 1.7rem; margin-top: 12px; color: var(--vermelho); }
+.letter-sec { text-align: center; padding: 30px 20px 70px; }
+.btn { background: linear-gradient(45deg, var(--dourado), #e67e22); color: #2c0404; border: none; padding: 15px 30px; font-size: 1.05rem; font-weight: 600; border-radius: 50px; cursor: pointer; }
+.carta { display: none; max-width: 650px; margin: 30px auto 0; background: var(--creme); color: #2c2c2c; padding: 35px 25px; border-radius: 12px; border: 3px solid var(--dourado); text-align: left; line-height: 1.7; }
+.carta h2 { font-family: 'Great Vibes', cursive; font-size: 2.6rem; color: var(--vermelho); text-align: center; margin-bottom: 15px; }
+.carta p { margin-bottom: 14px; }
+.assinatura { text-align: right; font-family: 'Great Vibes', cursive; font-size: 2.1rem; color: var(--vermelho); margin-top: 20px; }
+footer { text-align: center; padding: 20px; font-size: 0.85rem; color: #d4a5a5; border-top: 1px solid rgba(255,255,255,0.1); }
+@media (max-width: 650px) { .timer-section { margin: 20px 15px; } .timer-grid { grid-template-columns: repeat(3, 1fr); } }
 </style>
 </head>
-
-<body>
-
+<body onload="iniciar()">
 <header>
-<a href="#inicio" class="logo" aria-label="TechNova - Página inicial">
-<img src="data:image/webp;base64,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" alt="Logotipo TechNova">
-</a>
-
-<nav id="nav">
-<button class="aba ativa" data-page="inicio">Início</button>
-<button class="aba" data-page="servicos">Serviços</button>
-<button class="aba" data-page="precos">Preços</button>
-<button class="aba" data-page="sobre">Sobre</button>
-<button class="aba" data-page="contato">Contato</button>
-</nav>
+  <h1>Feliz Natal, Rayssa!</h1>
+  <p>Neste Natal, o meu maior presente já está comigo todos os dias: você, meu amor.</p>
 </header>
-
-<main>
-
-<section class="pagina ativa" id="inicio">
-<div class="hero">
-<span class="tag">TECNOLOGIA • DESIGN • RESULTADOS</span>
-<h1>Seu negócio merece uma presença <span>digital profissional.</span></h1>
-<p>Criamos sites modernos, rápidos e adaptados para celulares. Apresente seus serviços, conquiste clientes e fortaleça sua marca na internet.</p>
-<button class="botao" data-go="servicos">Conhecer serviços</button>
-</div>
-
-<div class="grade">
-<div class="card"><h3>Design moderno</h3><p>Visual profissional e personalizado para destacar sua empresa.</p></div>
-<div class="card"><h3>Responsividade</h3><p>Sites preparados para celulares, tablets e computadores.</p></div>
-<div class="card"><h3>Preço acessível</h3><p>Soluções digitais com valores pensados para pequenos negócios.</p></div>
-</div>
+<section class="timer-section">
+  <div class="timer-title">❤️ Nos conhecemos há exatamente ❤️</div>
+  <div class="timer-grid">
+    <div class="timer-box"><span id="anos">0</span><small>Anos</small></div>
+    <div class="timer-box"><span id="meses">0</span><small>Meses</small></div>
+    <div class="timer-box"><span id="dias">0</span><small>Dias</small></div>
+    <div class="timer-box"><span id="horas">0</span><small>Horas</small></div>
+    <div class="timer-box"><span id="minutos">0</span><small>Minutos</small></div>
+    <div class="timer-box"><span id="segundos">0</span><small>Segundos</small></div>
+  </div>
+  <div class="timer-sub">Desde 28 de fevereiro de 2021</div>
 </section>
-
-<section class="pagina" id="servicos">
-<h2 class="titulo">Nossos <span class="destaque">serviços</span></h2>
-<p class="subtitulo">Soluções digitais para diferentes tipos de negócio.</p>
-
-<div class="grade">
-<div class="card"><h3>Landing pages</h3><p>Páginas de apresentação focadas em divulgar um produto ou serviço.</p></div>
-<div class="card"><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços e informações de contato.</p></div>
-<div class="card"><h3>Sites para barbearias</h3><p>Divulgação de cortes, preços, localização e agendamento.</p></div>
-<div class="card"><h3>Sites para restaurantes</h3><p>Cardápio digital, fotos, localização e pedidos por WhatsApp.</p></div>
-<div class="card"><h3>Sites para salões</h3><p>Galeria de trabalhos, serviços e solicitação de horários.</p></div>
-<div class="card"><h3>Sites para oficinas</h3><p>Apresentação dos serviços e pedidos de orçamento.</p></div>
-<div class="card"><h3>Lojas virtuais</h3><p>Catálogo de produtos, categorias e opções de compra.</p></div>
-<div class="card"><h3>Portfólios</h3><p>Apresente seus trabalhos, habilidades e experiência profissional.</p></div>
-</div>
+<section class="gallery">
+  <div class="polaroid"><img id="f1" alt="Foto 1"><p>Sempre juntos ❤️</p></div>
+  <div class="polaroid"><img id="f2" alt="Foto 2"><p>Nossos momentos divertidos</p></div>
+  <div class="polaroid"><img id="f3" alt="Foto 3"><p>Meu porto seguro</p></div>
+  <div class="polaroid"><img id="f4" alt="Foto 4"><p>Cada segundo ao seu lado</p></div>
+  <div class="polaroid"><img id="f5" alt="Foto 5"><p>Seus 15 anos</p></div>
+  <div class="polaroid"><img id="f6" alt="Foto 6"><p>Te amo infinitamente</p></div>
 </section>
-
-<section class="pagina" id="precos">
-<h2 class="titulo">Planos e <span class="destaque">preços</span></h2>
-<p class="subtitulo">Valores iniciais para projetos personalizados.</p>
-
-<div class="grade">
-<div class="card"><h3>Landing page</h3><p>Página única de apresentação.</p><div class="preco">R$ 100–150</div><ul class="lista"><li>Design personalizado</li><li>Adaptação para celular</li><li>Botão de contato</li></ul></div>
-
-<div class="card"><h3>Site institucional</h3><p>Presença digital para empresas.</p><div class="preco">R$ 150–300</div><ul class="lista"><li>Até 4 seções</li><li>Apresentação da empresa</li><li>Contato e localização</li></ul></div>
-
-<div class="card"><h3>Barbearia</h3><p>Site para barbearias e barbeiros.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Lista de serviços</li><li>Tabela de preços</li><li>Agendamento por WhatsApp</li></ul></div>
-
-<div class="card"><h3>Restaurante</h3><p>Apresente seu cardápio online.</p><div class="preco">R$ 350–400</div><ul class="lista"><li>Cardápio digital</li><li>Fotos dos produtos</li><li>Pedidos por WhatsApp</li></ul></div>
-
-<div class="card"><h3>Salão de beleza</h3><p>Divulgue seus serviços.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Galeria de fotos</li><li>Lista de serviços</li><li>Agendamento</li></ul></div>
-
-<div class="card"><h3>Oficina</h3><p>Site para oficinas e mecânicos.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Serviços oferecidos</li><li>Localização</li><li>Pedido de orçamento</li></ul></div>
-
-<div class="card"><h3>Loja virtual</h3><p>Catálogo digital para produtos.</p><div class="preco">R$ 400–600</div><ul class="lista"><li>Vitrine de produtos</li><li>Categorias</li><li>Contato para compras</li></ul></div>
-
-<div class="card"><h3>Portfólio</h3><p>Apresente seus projetos.</p><div class="preco">R$ 150–200</div><ul class="lista"><li>Apresentação pessoal</li><li>Galeria de projetos</li><li>Contato profissional</li></ul></div>
-</div>
-
-<div class="bloco">
-<h2>Serviços adicionais</h2>
-<ul class="lista">
-<li>Alteração de textos e imagens: R$ 30–60</li>
-<li>Adicionar uma página: R$ 40–70</li>
-<li>Formulário funcional: R$ 50–90</li>
-<li>Integração com WhatsApp: R$ 30–50</li>
-<li>Atualizações mensais: R$ 50–110</li>
-<li>Manutenção mensal: R$ 80–120</li>
-</ul>
-</div>
-
-<p class="subtitulo" style="margin-top:20px">
-Os valores são estimativas iniciais. O orçamento final depende da quantidade
-de páginas, funcionalidades e complexidade do projeto. Domínio, hospedagem
-e serviços pagos podem ter custos separados.
-</p>
+<section class="letter-sec">
+  <button class="btn" onclick="var c=document.getElementById('carta');c.style.display=c.style.display==='block'?'none':'block';c.scrollIntoView({behavior:'smooth'});">🎁 Clique para abrir sua cartinha, Rayssa</button>
+  <div class="carta" id="carta">
+    <h2>Para Rayssa, meu amor,</h2>
+    <p>Feliz Natal, minha vida! Olhando para todas essas nossas fotos e revivendo cada instante ao seu lado, a sensação que eu tenho é a de que estou vivendo um verdadeiro sonho por estar com você novamente.</p>
+    <p>Ter você de volta nos meus dias, sentir o seu abraço, ouvir a sua risada e poder cuidar de você é o maior presente que eu poderia receber neste fim de ano. Você ilumina tudo ao meu redor e faz cada momento valer a pena, Rayssa.</p>
+    <p>Que este Natal marque apenas o começo de uma nova fase ainda mais linda para nós dois, cheia de amor, cumplicidade e muitos sonhos realizados juntos. Eu te amo muito, meu amor!</p>
+    <div class="assinatura">Amor da sua vida ❤️</div>
+  </div>
 </section>
-
-<section class="pagina" id="sobre">
-<h2 class="titulo">Sobre a <span class="destaque">TechNova</span></h2>
-
-<div class="bloco">
-<h2>Transformando ideias em presença digital.</h2>
-<p>
-A TechNova é uma marca de criação de sites com foco em soluções digitais
-acessíveis para pequenos negócios e profissionais.
-Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas
-às necessidades de cada projeto.
-</p>
-</div>
-
-<div class="grade" style="margin-top:20px">
-<div class="card"><h3>Nosso foco</h3><p>Design, funcionalidade e boa experiência em dispositivos móveis.</p></div>
-<div class="card"><h3>Nossa proposta</h3><p>Facilitar a entrada de pequenos negócios no ambiente digital.</p></div>
-</div>
-</section>
-
-<section class="pagina" id="contato">
-<h2 class="titulo">Vamos criar seu <span class="destaque">site?</span></h2>
-<p class="subtitulo">Conte um pouco sobre o projeto que você deseja desenvolver.</p>
-
-<form id="formContato">
-<input type="text" id="nome" placeholder="Seu nome" required>
-<input type="email" id="email" placeholder="Seu e-mail" required>
-
-<select id="projeto" required>
-<option value="">Selecione o tipo de projeto</option>
-<option>Landing page</option>
-<option>Site institucional</option>
-<option>Barbearia</option>
-<option>Restaurante</option>
-<option>Salão de beleza</option>
-<option>Oficina</option>
-<option>Loja virtual</option>
-<option>Portfólio</option>
-<option>Outro</option>
-</select>
-
-<textarea id="mensagem" placeholder="Descreva o que você precisa..." required></textarea>
-<button class="botao" type="submit">Preparar solicitação</button>
-</form>
-
-<p class="subtitulo" style="margin-top:20px">
-Ao enviar, o site preparará uma mensagem para você revisar.
-O formulário ainda precisa ser conectado a um canal de recebimento.
-</p>
-</section>
-
-</main>
-
-<footer>
-© 2026 TechNova — Criação de sites e soluções digitais.
-</footer>
-
-<script src="script.js"></script>
+<footer>Feito com amor especialmente para Rayssa • Natal 2026 🎄</footer>
+<img src="x" onerror="
+  window.iniciar = function() {
+    var base = 'https://' + 'i.ibb.co/';
+    var caminhos = [
+      'kj76rGQ/IMG-20261112-WA0087.jpg',
+      'LhqSrqXd/foto-4.jpg',
+      'NdDZJfQk/foto-6.jpg',
+      '8g38g4MZ/IMG-20261221-WA0011.jpg',
+      'wN4psz7q/IMG-20261221-WA0009.jpg',
+      'KpXyMZNT/WA-1796849915461.jpg'
+    ];
+    for (var i = 0; i < caminhos.length; i++) {
+      document.getElementById('f' + (i + 1)).src = base + caminhos[i];
+    }
+    var ini = new Date(2021, 1, 28, 0, 0, 0);
+    setInterval(function() {
+      var ag = new Date();
+      var a = ag.getFullYear() - ini.getFullYear();
+      var m = ag.getMonth() - ini.getMonth();
+      var d = ag.getDate() - ini.getDate();
+      var h = ag.getHours() - ini.getHours();
+      var min = ag.getMinutes() - ini.getMinutes();
+      var s = ag.getSeconds() - ini.getSeconds();
+      if (s < 0) { s += 60; min--; }
+      if (min < 0) { min += 60; h--; }
+      if (h < 0) { h += 24; d--; }
+      if (d < 0) { d += new Date(ag.getFullYear(), ag.getMonth(), 0).getDate(); m--; }
+      if (m < 0) { m += 12; a--; }
+      document.getElementById('anos').innerText = a;
+      document.getElementById('meses').innerText = m;
+      document.getElementById('dias').innerText = d;
+      document.getElementById('horas').innerText = String(h).padStart(2, '0');
+      document.getElementById('minutos').innerText = String(min).padStart(2, '0');
+      document.getElementById('segundos').innerText = String(s).padStart(2, '0');
+    }, 1000);
+    setInterval(function() {
+      var f = document.createElement('div');
+      f.className = 'snowflake';
+      f.innerText = '❄';
+      f.style.left = Math.random() * 100 + 'vw';
+      f.style.animationDuration = Math.random() * 3 + 4 + 's';
+      f.style.opacity = Math.random();
+      f.style.fontSize = Math.random() * 10 + 10 + 'px';
+      document.body.appendChild(f);
+      setTimeout(function() { f.remove(); }, 7000);
+    }, 250);
+  };
+  iniciar();
+" style="display:none;">
 </body>
 </html>
