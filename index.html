@@ -4,61 +4,391 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TechNova: criação de sites modernos e profissionais para pequenos negócios.">
+<meta name="description" content="TechNova — criação de sites modernos, profissionais e personalizados para empresas e pequenos negócios.">
 <meta name="theme-color" content="#080610">
-<title>TechNova | Sites profissionais</title>
+<title>TechNova | Desenvolvimento Digital</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 html{scroll-behavior:smooth}
-body{background:#07060d;color:#f4f2fa}
-header{background:#0b0913;border-bottom:1px solid #382052;padding:12px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+body{background:#07060d;color:#f4f2fa;overflow-x:hidden}
+a{color:inherit}
+header{
+background:rgba(11,9,19,.94);
+backdrop-filter:blur(16px);
+border-bottom:1px solid #382052;
+padding:10px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+position:sticky;
+top:0;
+z-index:100
+}
 .logo{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
-.logo img{display:block;width:230px;height:62px;object-fit:contain}
-nav{display:flex;gap:8px;flex-wrap:wrap}
-.aba{background:transparent;border:1px solid transparent;color:#b9adc9;padding:10px 13px;border-radius:8px;cursor:pointer;transition:.3s}
-.aba:hover,.aba.ativa{color:#c084fc;border-color:#7e22ce;background:#21132f}
-main{width:100%;max-width:1200px;margin:auto;padding:45px 7%;min-height:75vh}
-.pagina{display:none;animation:aparecer .35s ease}
+.logo img{display:block;width:210px;height:58px;object-fit:contain}
+nav{display:flex;gap:7px;flex-wrap:wrap}
+.aba{
+background:transparent;
+border:1px solid transparent;
+color:#b9adc9;
+padding:10px 12px;
+border-radius:8px;
+cursor:pointer;
+transition:.3s
+}
+.aba:hover,.aba.ativa{
+color:#d8a8ff;
+border-color:#7e22ce;
+background:#21132f
+}
+main{width:100%;max-width:1250px;margin:auto;padding:45px 6%;min-height:75vh}
+.pagina{display:none;animation:aparecer .4s ease}
 .pagina.ativa{display:block}
-@keyframes aparecer{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.hero{text-align:center;padding:65px 10px}
-.tag{display:inline-block;color:#c084fc;border:1px solid #7134a6;background:#1b1028;padding:8px 15px;border-radius:30px;font-size:13px;margin-bottom:22px}
-h1{font-size:clamp(34px,7vw,58px);line-height:1.12;margin-bottom:20px}
-h1 span,.destaque{color:#b45cff}
-.hero p{color:#b9adc9;max-width:650px;margin:auto;line-height:1.7;font-size:17px}
-.botao{display:inline-block;background:#8b5cf6;color:#fff;padding:14px 23px;border-radius:8px;text-decoration:none;border:none;font-weight:bold;cursor:pointer;margin-top:25px;transition:.3s}
-.botao:hover{background:#a855f7;transform:translateY(-3px);box-shadow:0 5px 25px #8b5cf655}
-.titulo{font-size:32px;margin-bottom:12px}
-.subtitulo{color:#b9adc9;line-height:1.6;margin-bottom:30px}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#100d1b;border:1px solid #382052;padding:24px;border-radius:13px;transition:.3s}
-.card:hover{border-color:#a855f7;transform:translateY(-4px);box-shadow:0 8px 25px #8b5cf618}
-.card h3{color:#c084fc;font-size:19px;margin-bottom:13px}
-.card p{color:#b9adc9;line-height:1.6;font-size:14px}
+@keyframes aparecer{
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
+}
+.hero{
+text-align:center;
+padding:90px 10px 80px;
+position:relative;
+isolation:isolate
+}
+.hero:before{
+content:"";
+position:absolute;
+width:350px;height:350px;
+background:#8b5cf6;
+filter:blur(150px);
+opacity:.14;
+top:0;left:50%;
+transform:translateX(-50%);
+z-index:-1
+}
+.tag{
+display:inline-block;
+color:#d8a8ff;
+border:1px solid #7134a6;
+background:#1b1028;
+padding:9px 17px;
+border-radius:30px;
+font-size:12px;
+letter-spacing:2px;
+margin-bottom:25px
+}
+h1{
+font-size:clamp(36px,7vw,67px);
+line-height:1.12;
+margin-bottom:23px;
+letter-spacing:-2px
+}
+h1 span,.destaque{
+background:linear-gradient(90deg,#c084fc,#8b5cf6,#e0b3ff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent
+}
+.hero p{
+color:#b9adc9;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+font-size:17px
+}
+.botao{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+gap:9px;
+background:linear-gradient(110deg,#7c3aed,#a855f7);
+color:white;
+padding:15px 24px;
+border-radius:9px;
+text-decoration:none;
+border:none;
+font-weight:bold;
+cursor:pointer;
+margin-top:25px;
+transition:.3s
+}
+.botao:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 30px #8b5cf655
+}
+.botao-secundario{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+padding:13px 19px;
+border:1px solid #7540a5;
+border-radius:9px;
+text-decoration:none;
+color:#d8a8ff;
+margin-top:25px;
+transition:.3s
+}
+.botao-secundario:hover{background:#21132f}
+.grade{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px
+}
+.card{
+background:linear-gradient(145deg,#151020,#0d0a15);
+border:1px solid #382052;
+padding:25px;
+border-radius:15px;
+transition:.3s
+}
+.card:hover{
+border-color:#a855f7;
+transform:translateY(-5px);
+box-shadow:0 10px 30px #8b5cf618
+}
+.card h3{color:#d0a0ff;font-size:19px;margin-bottom:13px}
+.card p{color:#b9adc9;line-height:1.7;font-size:14px}
+.titulo{font-size:clamp(27px,5vw,36px);margin-bottom:12px}
+.subtitulo{color:#b9adc9;line-height:1.7;margin-bottom:30px}
+.icone{
+width:45px;height:45px;
+display:flex;align-items:center;justify-content:center;
+background:#251335;border:1px solid #573078;
+border-radius:12px;
+font-size:21px;
+margin-bottom:17px
+}
+
+/* PORTFÓLIO */
+.portfolio-intro{
+text-align:center;
+padding:35px 0 40px
+}
+.portfolio-intro p{
+max-width:650px;
+margin:12px auto 0;
+color:#b9adc9;
+line-height:1.7
+}
+.projetos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+.projeto{
+overflow:hidden;
+background:#100d1b;
+border:1px solid #382052;
+border-radius:17px;
+transition:.35s
+}
+.projeto:hover{
+transform:translateY(-7px);
+border-color:#a855f7;
+box-shadow:0 15px 40px #8b5cf622
+}
+.projeto-visual{
+height:210px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+position:relative;
+overflow:hidden;
+text-align:center;
+padding:20px
+}
+.projeto-visual:before{
+content:"";
+position:absolute;
+width:180px;height:180px;
+border-radius:50%;
+filter:blur(75px);
+opacity:.5
+}
+.nara-visual{
+background:linear-gradient(135deg,#25162b,#100d18 65%,#39203b)
+}
+.nara-visual:before{background:#db9cc3}
+.rayssa-visual{
+background:linear-gradient(135deg,#30152e,#130d20 65%,#51254d)
+}
+.rayssa-visual:before{background:#c15ebd}
+.visual-conteudo{position:relative;z-index:1}
+.visual-conteudo .simbolo{
+font-size:43px;
+display:block;
+margin-bottom:12px
+}
+.visual-conteudo strong{
+font-size:25px;
+letter-spacing:2px;
+display:block
+}
+.visual-conteudo small{
+display:block;
+font-size:10px;
+letter-spacing:3px;
+margin-top:8px;
+color:#e4c9ed
+}
+.projeto-info{padding:24px}
+.projeto-info h3{font-size:21px;margin-bottom:10px}
+.projeto-info p{
+color:#b9adc9;
+font-size:14px;
+line-height:1.7;
+min-height:70px
+}
+.projeto-tag{
+display:inline-block;
+font-size:11px;
+color:#d4a6ff;
+background:#251432;
+border:1px solid #573078;
+padding:6px 10px;
+border-radius:20px;
+margin-bottom:14px
+}
+.projeto-link{
+display:flex;
+justify-content:center;
+align-items:center;
+width:100%;
+padding:13px;
+border-radius:8px;
+background:#21132f;
+border:1px solid #7540a5;
+color:#d8a8ff;
+text-decoration:none;
+font-weight:bold;
+font-size:13px;
+margin-top:20px;
+transition:.3s
+}
+.projeto-link:hover{background:#7032a8;color:white}
+.portfolio-final{
+text-align:center;
+margin-top:35px;
+padding:30px;
+background:linear-gradient(120deg,#1b1028,#100d1b);
+border:1px solid #542878;
+border-radius:15px
+}
+.portfolio-final p{color:#b9adc9;line-height:1.7}
+
+/* PREÇOS E CONTEÚDO */
 .preco{color:white;font-size:25px;font-weight:bold;margin:18px 0 5px}
 .preco small{color:#a99ab9;font-size:13px;font-weight:normal}
-.etiqueta{color:#c084fc;font-size:12px;margin-top:8px}
 .lista{list-style:none;margin-top:17px}
 .lista li{color:#c9bfd5;margin:10px 0;font-size:14px}
 .lista li::before{content:"✓ ";color:#c084fc}
-.bloco{background:linear-gradient(120deg,#1b1028,#100d1b);border:1px solid #542878;border-radius:14px;padding:30px;margin-top:30px}
+.bloco{
+background:linear-gradient(120deg,#1b1028,#100d1b);
+border:1px solid #542878;
+border-radius:14px;
+padding:30px;
+margin-top:30px
+}
 .bloco h2{margin-bottom:12px;color:#c084fc}
 .bloco p{color:#c3b8d1;line-height:1.7}
+
+/* INSTAGRAM */
+.instagram{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap;
+background:linear-gradient(120deg,#21132f,#100d1b);
+border:1px solid #66338d;
+border-radius:15px;
+padding:24px;
+margin-top:30px
+}
+.instagram-info{display:flex;align-items:center;gap:15px}
+.instagram-icone{
+width:48px;height:48px;
+display:grid;place-items:center;
+font-size:25px;
+border-radius:13px;
+background:linear-gradient(135deg,#8535ad,#d34e8c,#f5a04c)
+}
+.instagram-info h3{font-size:17px}
+.instagram-info p{color:#b9adc9;font-size:13px;margin-top:5px}
+.instagram a{
+background:#8b5cf6;
+padding:12px 18px;
+border-radius:8px;
+text-decoration:none;
+font-size:13px;
+font-weight:bold
+}
+
+/* FORMULÁRIO */
 form{max-width:600px;display:grid;gap:15px}
-input,textarea,select{width:100%;padding:14px;border-radius:8px;border:1px solid #49305f;background:#100d1b;color:white;outline:none}
+input,textarea,select{
+width:100%;
+padding:14px;
+border-radius:8px;
+border:1px solid #49305f;
+background:#100d1b;
+color:white;
+outline:none
+}
 input:focus,textarea:focus,select:focus{border-color:#a855f7}
 textarea{min-height:120px;resize:vertical}
 form .botao{margin-top:0}
-footer{text-align:center;padding:25px;color:#8f829e;border-top:1px solid #382052;font-size:13px}
+footer{
+text-align:center;
+padding:30px 15px;
+color:#8f829e;
+border-top:1px solid #382052;
+font-size:13px;
+line-height:2
+}
+footer a{color:#c084fc;text-decoration:none}
 
-@media(max-width:600px){
-header{justify-content:center;padding:12px 5%}
-.logo img{width:205px;height:55px}
-nav{justify-content:center}
-.aba{padding:9px;font-size:12px}
+/* BOTÃO FLUTUANTE */
+.whatsapp-flutuante{
+position:fixed;
+right:20px;
+bottom:20px;
+z-index:90;
+width:55px;
+height:55px;
+border-radius:50%;
+display:grid;
+place-items:center;
+background:#25d366;
+color:white;
+font-size:25px;
+text-decoration:none;
+box-shadow:0 5px 25px #25d36655;
+transition:.3s
+}
+.whatsapp-flutuante:hover{transform:scale(1.1)}
+
+@media(max-width:700px){
+header{justify-content:center;padding:10px 4%;gap:10px}
+.logo img{width:185px;height:50px}
+nav{justify-content:center;gap:4px}
+.aba{padding:9px 10px;font-size:12px}
 main{padding:30px 5%}
-.hero{padding:45px 5px}
+.hero{padding:65px 5px}
+.hero p{font-size:15px}
+.projetos{grid-template-columns:1fr}
+.instagram{align-items:flex-start}
+.instagram a{width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{
+scroll-behavior:auto!important;
+animation:none!important;
+transition:none!important
+}
 }
 </style>
 </head>
@@ -67,12 +397,13 @@ main{padding:30px 5%}
 
 <header>
 <a href="#inicio" class="logo" aria-label="TechNova - Página inicial">
-<img src="data:image/webp;base64,UklGRoAQAABXRUJQVlA4IHQQAACQZQCdASoIAoIAPyWGulauKKykqNH70cAkiU3bIL++akB0/ymmJ/8Lzvbj/uOKcSNbJ9HPmAc+XzF+br6YP8Vvzm9R4FZ/tO4P9cu8vfy79vARyg7B3xPMIs6PoD2F+y+wUfdf+l7AH8n/1XpM6VtQ80rCt0KOcuVoYRNmklLpS9UQcXGHxKCczV6rWk6qyuje+Ww9QpyZacAKbDJIt4F/8ql/Fqrpo3livT63r55A9+bpnyKFOTLTsiwnDbmH3MeB/K84ylwX9maad7BnJZ+xr0HelRldCsCNObU3v9yxOG9rp7+vU/qgRdWUv8Cs+uXrLsH+DRudlMjdPk8YX43ZrwXHmXrksjUpirHmLRzpcDIeFF3WB9pgYT6H9QKbfoUnvEmrpXp9EVU3AsNl/Ai18W3VgH+rd1DNgSKh/3wQOxbff6UKwm29S7mmDaB941P0XcMsLmx1+mfIC2HmtQWmjlwRaltY78+ngu5tdYUEI78cFSV5hWZhxRS6w3twyb+B/ssHlaOoKBjTG7ljgzV2OFVhATtFK9m3lSAPIy34vBrjL5MqLW6hTQZLuMYz+hzjDJE/2jX24sAlz5GKL2nyst6AqHkBaV8ghVHW/UXWLcsCc7OYAxP5aJfywZGvFGZN1WRdsoiCOWv8czeTJn5fsmV6exr30UASYnF0oX5Dxsm74+l8nclvCAnfVo9xAMBlCVzN60tSC9lTgVT1GRXklVHl/qhcjhHD4do6fOBRBRQJLXnlk+z/JwXRKUAZm8BHXIRgjmwDPgKxH4weePxj5u2iIDdnjKTd/cNpqzHDmlZTSVro3OrmD5LkTIQ+2lexHjy2UNcD+LT6PlAilqJKLFh4dBgWaFG/ZsYYtCnuO++NEXw7h7bofr3Yy1sVSRGBZOlKjMSST3cuP/cdfLkcNEP/2gTR6fpZPk/Qt90WWNeHoBzTwr07xZFttDgt2SnjxO6UexcoiLxrWRC87/ULJUtlvasAZ2dHBPno8xDjURlUsPUArPQyOEKdUdr2lD4YffrXss9idofcrPjGi7fTJ6VA4MCJpv94GwWzzKIt7tr6cfXzWpHV4BZhkyy61tunDfvrYAD+8UYsw4DynjPI7BwKGkwg4W6nWBPipWXuBWEMRvZ+T617J0cy/H3UHHYXnN4TDUezUnID1lIh/B52ec86bPhL4Fretlywj4m8IjuY6uRf+s0WcoL0ttqSyYJfe2Z7WzSeOXSa2uh1AieUIsjCAFLK6jOKvcgrSOsSMSIzpfwi4dqLmBM/oZ+Tf3ss46cNjhbUClu/hXz6t8gwnKPDqtAVhPjGpKu6YN4bIfiMFH3jGFnumQ92eljbtDrNeLDM1ZoMhtlhjEUAAAAAAuY45FLfIAhFLKd3/8kFpNpvmdZIQzOg3CEcTf1PrcR65zUDfTomVrujZjN21/GNYIyksjkjUP0j4RdWaToBd3IBcLOYwAlYq/RbJ4u97YaKriOOB0jYyViHW9oI2zziI/1zZH/2DhGz7/pNHVvRfK4AmFHIILGm9nkhaQcXQzx8CpusfM8tJJACGPAb2WHEorXT86EN3LZGlHdroLSpppAaaRau/t9D4BfVr+PXUyh4yR6ayoOkGOjeeLVwzivG/uw7aK1ytB53f4aEgUlzhmhIMbGj1tXMaXaOwk2WOfqHjIA4uJvVgRnVX2Wg97ZaPsnxykCBhLEqtjBd5mPxyPuyB5ExlJ3TgiMytBkM5n0c7u6Fmgyuj7Rp22+rhq5GBwDxUe4bxedmEXlmKYDAqN7g0aETqhgacYxghICFPckn5oiQ31Z9ZR12zJzfrnrCfTYdQmi2Bt/aX4n0BM0J1YPLvgFMTPKJogWhaIZw4k3+S12dvaeSZ32/7f7EzwByxHAQrXs6tj/Na24mGLd2PAOAG9011h1uWydUWvelTrJRCf4ITO/wg4RttHytBBWA7t8y/DxNIjv/bR+MprMRr4nFlpNio6Sp1V6t1s2/0eLzV17jx8iEFzZlkkZE3INSNbbutfImPV6bPiS+JWLk458vA+rS0vwPwGwJj8bYq+AavsztbmmwnmBZnjmiiney7isUyFS3qtCA6Mn3FqVcJl9jBaQm43IbKELspeKoRiSzVME4ZQIhQQg6aL/KTowC2wP/iOKptHnfmpiQ4M9Ubwi76vMQ4Ywzu0yfP1fKPko00gRqdWhDM0WAYHwqVDwFOzVjnYFR9rXBXgHr8B5QOebcoU61cbgXSjcnGtGtT7PcU1BulRygIjp0b/0Hft+vYb32Rr2B9ob8Wa3mCbQRZMnEm05wm0Nzr5vaoOjQ9qKvcpmanEYGZp0PzQwPEcT+Gpwpr0cj13Ek+8LD7MY5Vu3aQpOM8ACPG8eI/3WdYIrC2xdoFG33Tqn+43odzlqJccL9rVRr/fj2O+bA/QJ1lPRsYXGUq7AV6z9nQSfNreZyDxq32YhjadwUKjzzYJb76KnYLC/AlEhMeKJ9dlohffL7EUcww58X/J5nyRTnQgFLrjLK17CiCx7TFTiYCHxuYy9YfC2C5ZsU6Qe+wcqzP8NbllRGIynrTZ/sjyvS264Jj0kE+hls/by80nmv1gKWf6s7GXUzze0/e6pObb1Xv4K4DZA1qomfVa1bPe2zxMHAuFSNFlDatVEdvbwNBXupGfxIk+0ZHeS7bcoPl7c3fzRe6gVjSd0KfX1LgAA7hdGfR39QqsBl3NVBhVFSmk3AW4bTCPzBZLykme7+myVDUo3p/goMqiBX52IKMJh0OAy4HoBqmz6fQ/rvWQ6a27LAFZPXBj5YOQB+aJwZ9+WzIteMR2SsP4ZDDrXA6q8EMqcEnWJX5bNUAZ/GYDxKCDwVQWVWlFKcBK/hM/Rz/UFbAIn3xnUROwTlcsI1gqAPTMAVaA754GTWeitEgMiejDFYYGpU8Irqk8a/bOaudjs3tNExGXYTP1M83bBakeZLsbUKlDNxtV5MpMHnh3ntr7EeLsBwNhzV1dWLWLPduz52LGrLDC3NSeEoll4axX/pJLDl5EqV7DhhSWgzTaizCAiajFqsxcEmUoNXj+Cnd1tR+pLTh2a+FMdb6eHPGEVjDRrV5+5ESCLI0Br1RY31902sehuM8NBrCEgI7vekGtjEUlkdIEb8hK6UfVspB9kLu9EBJFxcmaZ26Idx9jN2PLMujNlYgOYnYFbsbbltgWsrm6u2515KkPzAQJo8UkuIaN6sXWngC71ZuBVCah2aj8JXX0MpAQY+dgJVZ38qYeZsYt9sH2t/r1ze3xOwn7BpjRwqG7kbfC0snDAXN7ehOOjObE0R76BdN6E+UJXMkj68t1R6Xv/DWWyB2cxsuJc6aiHE5FD28fpTXW8qsrJfSnwtUkJR2URyrqYmA5XRPqVC9ngkntVGLFRYhyMgg5hYW+DuZuZWYVgT4AIGYWIUXTxGDa3i6rLL++vj2owwg/kQ9Pol0yIHSMhAAZ/2d6/rfmb7CIUJma1GIgxRIPu4ijInpMPl51x2J5lf7S9h0R2a+5YJ089jPwQjebkVrFVoXWoFRgSF2li0xvE0kfWRen/pnQtYkmXgmIhtn1DdJ6Yyd4SFiyUHD+45SBC1DU3VUJFCkFVHTU7yxWB2eG/AB+gsKGc0M2sHD3sc9/WRwoNjVCS0InOQfxsMeO+BDsWODFcOTPi7/IeHvbZaxaJboUnFequQnn6kwEJjab9PxmRMP7hyefYel0bIyiBC0XkfT5VbhmDXVV8sq0arLU1UJ82/Ul0oKWGprwSlJBiwPN+dPwyQ4wGOy88ZM8u1ZhgSqX2bX9LsT887ZOYeCxyQVBoZBJDBDprRRlGfvRXRu//C+Rxgew8EUpucnNXsfyYBKT5yM7zV7YLP1P7Gcpd5wgo+u2qWLn3MWOpV7d6KCY7xtcD2bOjtr2FEJxcI8vzuHWt1HUnY5rOQawjJbOt9z6CT24P5dw6RQndnEFvReMdn0CKP1RO3axFHuDXTeQ0jmj6z3TMCHFO3nGX1fEeDcfZI0gItm3ZBQFMPLQ6zszH2fZSlETqjTsKZCUXF5WnuTaqu3EOAGY5eOV+/JAq043utUkbZc2worGmkuccGJYVlHVW8iy1pcSYBMbqN/8B1HUucZe2mch/XkR/or69hx5riDrEeh1f26iZ5WSip+Ilx2s4C+ROA1wla1vRubm8m5vl7D3+zX277hedAxeGSmrl6HnMaknu3UBwEA4PHLre6GlQB0sUqT7oJJzAq7Rkvy45jqrNulnav1USpVlQxs5xXLruWIfxZ6nwHSRqicrejX32SD9pU+mHla2REVzS9SFCp8+n/Z9OTGin5MrbVOHS630Z6py7ZkqFrHtWqHMjK97nOTRRh9EiVTl7V0nu2zXY/13P+7f/vNQ2csGjQjwc8S2PK/LZkU8UP/WJxxd5QAkTcd1GTZ6jvcpG+422DuZHAzOAXF4ozq77krwiwKSfFSkAA5w7tiUXkg64cc4+ZSQgCJ0KRlRjjmY7+sFvokgLhIwTNVH+mG4gjE5MPpMpdORCTG1fNXyd2m5QQlhcokDFYKPIqPf/rqSUk/Ex5Sfq98UrlS5PkaUl6BXyzrpiKswnVl7Fq5cZsxmJFK6cx8KSoQygq7jD1j7ofxtNXz5K967unKXyVT8fVL47PKMs0CGaf65k1DC5aglEaaA0l0zjuSo/Xhn1Hzmmlx2mGh3yrHeo10qL8D16Q6RpZaDSef5eXxRdpKQeTLU0h+/QAG4XYJ69H+VoO+1saY99F7CRpqnfvTarTa95cLmzLpCKU+7UweiAROAtGRNS62rqlz962vT0m85fpaXbLelQQMu5FE+zlwu9PwZMZwRFlbGDMyDXE2pv54WaZF99UvDNO0kJaFK3b2om47nTJVpTjPh9tu9jOGvNrvnbnOLNAX0ZJjJmIhLmc+nRT6ZM+jD/PlO6nhyQArh1O7KuGILyvoKvjtrj9EvoQUgm+lash+pRL3HWjuKMWvLDRqLVvSfWdGMJ9b9kFgf6XRLCxV0BR9lLiB8aH4E7cz3nkfJ+jQKNTkj/ruZw7YpNRkE7oColkbsh6owT573AsA2NFJEUjCXYOjBudsD35m5e/cgQy5JG8lkr8bIzsXGTFWLkvUskX3YvGTLmM50QjnMD8sgYM6slGAZKAy/rsl4B4DCamefDY18EGg4zJUr/c/Ijkg6bu53iZLGme7gjcvGl0BNMHzaFpzZ3V33ac+7nVCNRakZIYN4xYW9fQLTo/n+vE1ViQkb1XTj8qIQhylRTbs0eNXO5T0scIW3k+BpQl/SVvUNS8zyBZaJQHGEO8/LS36dOVoL73u1APZgISeQSNAfOAHYHu5kr1AVdnMIbXwrPKBxjXR0PjH0GinL0ulLE/ditPuKZUG1Xm53/EP8+mBYb3dC2NFKv+WLy7qT1AYVtKMac0oLN9wnSW2KDDru039EbWCc9FBLEtnQU8dtMxmRDLRh1naYAhEicfHeM2HLevUwNai4qSBxwdqD4kUEYc6HhAMj9wWCFGR41K1Zzn30eITRIVlS5Yv0QGcll5gODcBjPkL8vY/njOXHceq1dT4ELMSso26dmt83qXtKBLsq8Btkc5lj3IAAABLSA+TzqN7GX2UYo4RL8uarQAcYtsHaS/j2oAAAA=" alt="Logotipo TechNova">
+<img src="data:image/webp;base64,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" alt="Logotipo TechNova">
 </a>
 
 <nav id="nav">
 <button class="aba ativa" data-page="inicio">Início</button>
 <button class="aba" data-page="servicos">Serviços</button>
+<button class="aba" data-page="portfolio">Portfólio</button>
 <button class="aba" data-page="precos">Preços</button>
 <button class="aba" data-page="sobre">Sobre</button>
 <button class="aba" data-page="contato">Contato</button>
@@ -81,37 +412,117 @@ main{padding:30px 5%}
 
 <main>
 
+<!-- INÍCIO -->
 <section class="pagina ativa" id="inicio">
 <div class="hero">
 <span class="tag">TECNOLOGIA • DESIGN • RESULTADOS</span>
-<h1>Seu negócio merece uma presença <span>digital profissional.</span></h1>
-<p>Criamos sites modernos, rápidos e adaptados para celulares. Apresente seus serviços, conquiste clientes e fortaleça sua marca na internet.</p>
-<button class="botao" data-go="servicos">Conhecer serviços</button>
+<h1>Sua marca merece uma presença <span>digital extraordinária.</span></h1>
+<p>Criamos experiências digitais modernas e profissionais para transformar ideias em sites que valorizam sua marca e apresentam seu negócio ao mundo.</p>
+<button class="botao" data-go="portfolio">Conhecer projetos ↗</button>
+<br>
+<button class="botao-secundario" data-go="contato">Solicitar orçamento</button>
 </div>
 
 <div class="grade">
-<div class="card"><h3>Design moderno</h3><p>Visual profissional e personalizado para destacar sua empresa.</p></div>
-<div class="card"><h3>Responsividade</h3><p>Sites preparados para celulares, tablets e computadores.</p></div>
-<div class="card"><h3>Preço acessível</h3><p>Soluções digitais com valores pensados para pequenos negócios.</p></div>
+<div class="card">
+<div class="icone">✦</div>
+<h3>Design exclusivo</h3>
+<p>Identidade visual personalizada para destacar seu negócio e transmitir profissionalismo.</p>
+</div>
+<div class="card">
+<div class="icone">▣</div>
+<h3>Experiência mobile</h3>
+<p>Sites adaptados para celulares, tablets e computadores, com navegação intuitiva.</p>
+</div>
+<div class="card">
+<div class="icone">↗</div>
+<h3>Presença digital</h3>
+<p>Apresente seus serviços, fortaleça sua marca e facilite o contato com seus clientes.</p>
+</div>
+</div>
+
+<div class="bloco" style="text-align:center">
+<h2>Projetos que transformam ideias em realidade.</h2>
+<p>Conheça alguns dos trabalhos desenvolvidos pela TechNova.</p>
+<button class="botao" data-go="portfolio">Explorar portfólio</button>
 </div>
 </section>
 
+<!-- SERVIÇOS -->
 <section class="pagina" id="servicos">
 <h2 class="titulo">Nossos <span class="destaque">serviços</span></h2>
-<p class="subtitulo">Soluções digitais para diferentes tipos de negócio.</p>
+<p class="subtitulo">Soluções digitais pensadas para diferentes tipos de negócio.</p>
 
 <div class="grade">
-<div class="card"><h3>Landing pages</h3><p>Páginas de apresentação focadas em divulgar um produto ou serviço.</p></div>
-<div class="card"><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços e informações de contato.</p></div>
-<div class="card"><h3>Sites para barbearias</h3><p>Divulgação de cortes, preços, localização e agendamento.</p></div>
-<div class="card"><h3>Sites para restaurantes</h3><p>Cardápio digital, fotos, localização e pedidos por WhatsApp.</p></div>
-<div class="card"><h3>Sites para salões</h3><p>Galeria de trabalhos, serviços e solicitação de horários.</p></div>
-<div class="card"><h3>Sites para oficinas</h3><p>Apresentação dos serviços e pedidos de orçamento.</p></div>
-<div class="card"><h3>Lojas virtuais</h3><p>Catálogo de produtos, categorias e opções de compra.</p></div>
-<div class="card"><h3>Portfólios</h3><p>Apresente seus trabalhos, habilidades e experiência profissional.</p></div>
+<div class="card"><div class="icone">◈</div><h3>Landing pages</h3><p>Páginas de apresentação focadas em divulgar um produto ou serviço.</p></div>
+<div class="card"><div class="icone">▤</div><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços e informações de contato.</p></div>
+<div class="card"><div class="icone">✂</div><h3>Sites para barbearias</h3><p>Divulgação de cortes, preços, localização e agendamento.</p></div>
+<div class="card"><div class="icone">♨</div><h3>Sites para restaurantes</h3><p>Cardápio digital, fotos, localização e pedidos por WhatsApp.</p></div>
+<div class="card"><div class="icone">✿</div><h3>Sites para salões</h3><p>Galeria de trabalhos, serviços e solicitação de horários.</p></div>
+<div class="card"><div class="icone">⚙</div><h3>Sites para oficinas</h3><p>Apresentação de serviços e pedidos de orçamento.</p></div>
+<div class="card"><div class="icone">▣</div><h3>Lojas virtuais</h3><p>Catálogo de produtos, categorias e opções de compra.</p></div>
+<div class="card"><div class="icone">✧</div><h3>Portfólios</h3><p>Apresente seus trabalhos, habilidades e experiência profissional.</p></div>
+</div>
+
+<div class="bloco">
+<h2>Seu projeto começa com uma ideia.</h2>
+<p>Conte o que você precisa e vamos encontrar uma solução digital adequada ao seu negócio.</p>
+<button class="botao" data-go="contato">Começar meu projeto</button>
 </div>
 </section>
 
+<!-- PORTFÓLIO -->
+<section class="pagina" id="portfolio">
+<div class="portfolio-intro">
+<span class="tag">PORTFÓLIO TECHNOVA</span>
+<h2 class="titulo">Projetos <span class="destaque">realizados.</span></h2>
+<p>Mais do que sites, desenvolvemos experiências digitais personalizadas para valorizar negócios e profissionais.</p>
+</div>
+
+<div class="projetos">
+
+<article class="projeto">
+<div class="projeto-visual nara-visual">
+<div class="visual-conteudo">
+<span class="simbolo">✦</span>
+<strong>NARA</strong>
+<small>CABELOS</small>
+</div>
+</div>
+<div class="projeto-info">
+<span class="projeto-tag">BELEZA • CABELOS</span>
+<h3>Nara Cabelos</h3>
+<p>Projeto digital para apresentar o trabalho, os serviços e a identidade de um negócio do segmento de beleza.</p>
+<a class="projeto-link" href="https://bit.ly/espaço-nara" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
+</div>
+</article>
+
+<article class="projeto">
+<div class="projeto-visual rayssa-visual">
+<div class="visual-conteudo">
+<span class="simbolo">✿</span>
+<strong>RAYSSA</strong>
+<small>NAILS STUDIO</small>
+</div>
+</div>
+<div class="projeto-info">
+<span class="projeto-tag">BELEZA • NAIL DESIGN</span>
+<h3>Rayssa Nails Studio</h3>
+<p>Site personalizado para um estúdio de unhas, com apresentação dos serviços e identidade visual delicada.</p>
+<a class="projeto-link" href="https://rayssa-nails.onrender.com" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
+</div>
+</article>
+
+</div>
+
+<div class="portfolio-final">
+<h2>Seu negócio pode ser nosso próximo projeto.</h2>
+<p>Vamos desenvolver um site com a identidade da sua marca?</p>
+<button class="botao" data-go="contato">Solicitar meu site ↗</button>
+</div>
+</section>
+
+<!-- PREÇOS -->
 <section class="pagina" id="precos">
 <h2 class="titulo">Planos e <span class="destaque">preços</span></h2>
 <p class="subtitulo">Valores iniciais para projetos personalizados.</p>
@@ -147,31 +558,37 @@ main{padding:30px 5%}
 </div>
 
 <p class="subtitulo" style="margin-top:20px">
-Os valores são estimativas iniciais. O orçamento final depende da quantidade
-de páginas, funcionalidades e complexidade do projeto. Domínio, hospedagem
-e serviços pagos podem ter custos separados.
+Os valores são estimativas iniciais. O orçamento final depende da quantidade de páginas, funcionalidades e complexidade do projeto. Domínio, hospedagem e serviços pagos podem ter custos separados.
 </p>
 </section>
 
+<!-- SOBRE -->
 <section class="pagina" id="sobre">
 <h2 class="titulo">Sobre a <span class="destaque">TechNova</span></h2>
 
 <div class="bloco">
 <h2>Transformando ideias em presença digital.</h2>
-<p>
-A TechNova é uma marca de criação de sites com foco em soluções digitais
-acessíveis para pequenos negócios e profissionais.
-Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas
-às necessidades de cada projeto.
-</p>
+<p>A TechNova é uma marca de criação de sites com foco em soluções digitais acessíveis para pequenos negócios e profissionais. Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas às necessidades de cada projeto.</p>
 </div>
 
 <div class="grade" style="margin-top:20px">
 <div class="card"><h3>Nosso foco</h3><p>Design, funcionalidade e boa experiência em dispositivos móveis.</p></div>
 <div class="card"><h3>Nossa proposta</h3><p>Facilitar a entrada de pequenos negócios no ambiente digital.</p></div>
 </div>
+
+<div class="instagram">
+<div class="instagram-info">
+<div class="instagram-icone">◎</div>
+<div>
+<h3>Conheça a TechNova no Instagram</h3>
+<p>@techn.novas • Acompanhe nossos projetos</p>
+</div>
+</div>
+<a href="https://instagram.com/techn.novas" target="_blank" rel="noopener noreferrer">SEGUIR NO INSTAGRAM ↗</a>
+</div>
 </section>
 
+<!-- CONTATO -->
 <section class="pagina" id="contato">
 <h2 class="titulo">Vamos criar seu <span class="destaque">site?</span></h2>
 <p class="subtitulo">Conte um pouco sobre o projeto que você deseja desenvolver.</p>
@@ -194,20 +611,40 @@ Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas
 </select>
 
 <textarea id="mensagem" placeholder="Descreva o que você precisa..." required></textarea>
-<button class="botao" type="submit">Preparar solicitação</button>
+<button class="botao" type="submit">Solicitar orçamento ↗</button>
 </form>
 
 <p class="subtitulo" style="margin-top:20px">
-Ao enviar, o site preparará uma mensagem para você revisar.
-O formulário ainda precisa ser conectado a um canal de recebimento.
+Você poderá revisar a mensagem antes de enviá-la pelo WhatsApp.
 </p>
+
+<div class="instagram">
+<div class="instagram-info">
+<div class="instagram-icone">◎</div>
+<div>
+<h3>Instagram TechNova</h3>
+<p>@techn.novas</p>
+</div>
+</div>
+<a href="https://instagram.com/techn.novas" target="_blank" rel="noopener noreferrer">VISITAR INSTAGRAM ↗</a>
+</div>
 </section>
 
 </main>
 
 <footer>
-© 2026 TechNova — Criação de sites e soluções digitais.
+<strong>TechNova</strong> — Criação de sites e soluções digitais.
+<br>
+<a href="https://instagram.com/techn.novas" target="_blank" rel="noopener noreferrer">@techn.novas</a>
+<br>
+© 2026 TechNova. Todos os direitos reservados.
 </footer>
+
+<a class="whatsapp-flutuante"
+href="https://wa.me/556294672128"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Falar com a TechNova pelo WhatsApp">✆</a>
 
 <script src="script.js"></script>
 </body>
