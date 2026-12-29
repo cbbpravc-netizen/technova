@@ -1,6 +1,4 @@
 
-// TECHNOVA — Navegação funcional
-
 document.addEventListener("DOMContentLoaded", () => {
 
   const abas = document.querySelectorAll(".aba");
@@ -32,25 +30,29 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Navegação pelas abas
   abas.forEach(aba => {
     aba.addEventListener("click", () => {
       abrirPagina(aba.dataset.page);
     });
   });
 
+  // Navegação pelos botões internos
   document.querySelectorAll("[data-go]").forEach(botao => {
     botao.addEventListener("click", () => {
       abrirPagina(botao.dataset.go);
     });
   });
 
+  // Navegação pelo histórico
   window.addEventListener("popstate", () => {
     abrirPagina(location.hash.slice(1) || "inicio", false);
   });
 
+  // Abre a página indicada na URL
   abrirPagina(location.hash.slice(1) || "inicio", false);
 
-  // Formulário para WhatsApp
+  // Formulário de orçamento pelo WhatsApp
   const form = document.getElementById("formContato");
 
   if (form) {
