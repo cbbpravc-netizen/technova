@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TechNova — criação de sites modernos, profissionais e personalizados para empresas e pequenos negócios.">
+<meta name="description" content="TechNova — criação de sites profissionais, gestão de Instagram e posicionamento digital para empresas e pequenos negócios.">
 <meta name="theme-color" content="#080610">
-<title>TechNova | Desenvolvimento Digital</title>
+<title>TechNova | Soluções Digitais</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -15,7 +14,7 @@ body{background:#07060d;color:#f4f2fa;overflow-x:hidden}
 a{color:inherit}
 
 header{
-background:rgba(11,9,19,.94);
+background:rgba(11,9,19,.96);
 backdrop-filter:blur(16px);
 border-bottom:1px solid #382052;
 padding:10px 6%;
@@ -29,455 +28,219 @@ top:0;
 z-index:100
 }
 
-/* LOGO TECHNOVA CORRIGIDA */
-.logo{
-display:flex;
-align-items:center;
-gap:11px;
-text-decoration:none;
-flex-shrink:0;
-padding:3px 0;
-}
-
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
 .logo-marca{
-width:48px;
-height:48px;
-display:grid;
-place-items:center;
+width:48px;height:48px;display:grid;place-items:center;
 border-radius:13px;
 background:linear-gradient(135deg,#7c3aed,#a855f7,#d8a8ff);
-color:white;
-font-size:29px;
-font-weight:900;
-font-family:Arial,sans-serif;
+color:white;font-size:29px;font-weight:900;
 box-shadow:0 0 22px #8b5cf655;
-position:relative;
-overflow:hidden;
+position:relative
 }
-
-.logo-marca::after{
-content:"";
-position:absolute;
-inset:2px;
-border:1px solid #ffffff45;
-border-radius:11px;
+.logo-marca:after{
+content:"";position:absolute;inset:2px;
+border:1px solid #ffffff45;border-radius:11px
 }
+.logo-texto{display:flex;flex-direction:column;gap:4px}
+.logo-texto strong{font-size:23px;letter-spacing:1px}
+.logo-texto strong span{color:#c084fc}
+.logo-texto small{font-size:8px;letter-spacing:2.5px;color:#a99ab9}
 
-.logo-texto{
-display:flex;
-flex-direction:column;
-gap:4px;
-}
-
-.logo-texto strong{
-font-size:23px;
-letter-spacing:1px;
-color:#f4f2fa;
-line-height:1;
-}
-
-.logo-texto strong span{
-color:#c084fc;
-}
-
-.logo-texto small{
-font-size:8px;
-letter-spacing:2.5px;
-color:#a99ab9;
-white-space:nowrap;
-}
-
-/* NAVEGAÇÃO */
 nav{display:flex;gap:7px;flex-wrap:wrap}
 .aba{
-background:transparent;
-border:1px solid transparent;
-color:#b9adc9;
-padding:10px 12px;
-border-radius:8px;
-cursor:pointer;
-transition:.3s
+background:transparent;border:1px solid transparent;
+color:#b9adc9;padding:10px 12px;border-radius:8px;
+cursor:pointer;transition:.3s
 }
 .aba:hover,.aba.ativa{
-color:#d8a8ff;
-border-color:#7e22ce;
-background:#21132f
+color:#d8a8ff;border-color:#7e22ce;background:#21132f
 }
 
 main{width:100%;max-width:1250px;margin:auto;padding:45px 6%;min-height:75vh}
 .pagina{display:none;animation:aparecer .4s ease}
 .pagina.ativa{display:block}
-
 @keyframes aparecer{
 from{opacity:0;transform:translateY(15px)}
 to{opacity:1;transform:translateY(0)}
 }
 
 .hero{
-text-align:center;
-padding:90px 10px 80px;
-position:relative;
-isolation:isolate
+text-align:center;padding:90px 10px 80px;
+position:relative;isolation:isolate
 }
 .hero:before{
-content:"";
-position:absolute;
-width:350px;height:350px;
-background:#8b5cf6;
-filter:blur(150px);
-opacity:.14;
-top:0;left:50%;
-transform:translateX(-50%);
-z-index:-1
+content:"";position:absolute;width:350px;height:350px;
+background:#8b5cf6;filter:blur(150px);opacity:.14;
+top:0;left:50%;transform:translateX(-50%);z-index:-1
 }
-
 .tag{
-display:inline-block;
-color:#d8a8ff;
-border:1px solid #7134a6;
-background:#1b1028;
-padding:9px 17px;
-border-radius:30px;
-font-size:12px;
-letter-spacing:2px;
-margin-bottom:25px
+display:inline-block;color:#d8a8ff;border:1px solid #7134a6;
+background:#1b1028;padding:9px 17px;border-radius:30px;
+font-size:12px;letter-spacing:2px;margin-bottom:25px
 }
-
-h1{
-font-size:clamp(36px,7vw,67px);
-line-height:1.12;
-margin-bottom:23px;
-letter-spacing:-2px
-}
+h1{font-size:clamp(36px,7vw,67px);line-height:1.12;margin-bottom:23px;letter-spacing:-2px}
 h1 span,.destaque{
 background:linear-gradient(90deg,#c084fc,#8b5cf6,#e0b3ff);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent
+-webkit-background-clip:text;background-clip:text;color:transparent
 }
-
 .hero p{
-color:#b9adc9;
-max-width:700px;
-margin:auto;
-line-height:1.8;
-font-size:17px
+color:#b9adc9;max-width:700px;margin:auto;
+line-height:1.8;font-size:17px
 }
 
 .botao{
-display:inline-flex;
-justify-content:center;
-align-items:center;
-gap:9px;
+display:inline-flex;justify-content:center;align-items:center;gap:9px;
 background:linear-gradient(110deg,#7c3aed,#a855f7);
-color:white;
-padding:15px 24px;
-border-radius:9px;
-text-decoration:none;
-border:none;
-font-weight:bold;
-cursor:pointer;
-margin-top:25px;
-transition:.3s
+color:white;padding:15px 24px;border-radius:9px;
+text-decoration:none;border:none;font-weight:bold;
+cursor:pointer;margin-top:25px;transition:.3s
 }
-.botao:hover{
-transform:translateY(-4px);
-box-shadow:0 8px 30px #8b5cf655
-}
-
+.botao:hover{transform:translateY(-4px);box-shadow:0 8px 30px #8b5cf655}
 .botao-secundario{
-display:inline-flex;
-justify-content:center;
-align-items:center;
-padding:13px 19px;
-border:1px solid #7540a5;
-border-radius:9px;
-text-decoration:none;
-color:#d8a8ff;
-margin-top:25px;
-transition:.3s
+display:inline-flex;justify-content:center;align-items:center;
+padding:13px 19px;border:1px solid #7540a5;
+border-radius:9px;text-decoration:none;color:#d8a8ff;
+margin-top:25px;transition:.3s
 }
 .botao-secundario:hover{background:#21132f}
 
-.grade{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px
-}
-
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .card{
 background:linear-gradient(145deg,#151020,#0d0a15);
-border:1px solid #382052;
-padding:25px;
-border-radius:15px;
-transition:.3s
+border:1px solid #382052;padding:25px;border-radius:15px;transition:.3s
 }
-.card:hover{
-border-color:#a855f7;
-transform:translateY(-5px);
-box-shadow:0 10px 30px #8b5cf618
-}
+.card:hover{border-color:#a855f7;transform:translateY(-5px);box-shadow:0 10px 30px #8b5cf618}
 .card h3{color:#d0a0ff;font-size:19px;margin-bottom:13px}
 .card p{color:#b9adc9;line-height:1.7;font-size:14px}
-
 .titulo{font-size:clamp(27px,5vw,36px);margin-bottom:12px}
 .subtitulo{color:#b9adc9;line-height:1.7;margin-bottom:30px}
-
 .icone{
-width:45px;height:45px;
-display:flex;align-items:center;justify-content:center;
-background:#251335;border:1px solid #573078;
-border-radius:12px;
-font-size:21px;
-margin-bottom:17px
+width:45px;height:45px;display:flex;align-items:center;justify-content:center;
+background:#251335;border:1px solid #573078;border-radius:12px;
+font-size:21px;margin-bottom:17px
 }
 
 /* PORTFÓLIO */
-.portfolio-intro{
-text-align:center;
-padding:35px 0 40px
-}
-.portfolio-intro p{
-max-width:650px;
-margin:12px auto 0;
-color:#b9adc9;
-line-height:1.7
-}
-
-.projetos{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px
-}
-
+.portfolio-intro{text-align:center;padding:35px 0 40px}
+.portfolio-intro p{max-width:650px;margin:12px auto 0;color:#b9adc9;line-height:1.7}
+.projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
 .projeto{
-overflow:hidden;
-background:#100d1b;
-border:1px solid #382052;
-border-radius:17px;
-transition:.35s
+overflow:hidden;background:#100d1b;border:1px solid #382052;
+border-radius:17px;transition:.35s
 }
-.projeto:hover{
-transform:translateY(-7px);
-border-color:#a855f7;
-box-shadow:0 15px 40px #8b5cf622
-}
-
+.projeto:hover{transform:translateY(-7px);border-color:#a855f7;box-shadow:0 15px 40px #8b5cf622}
 .projeto-visual{
-height:210px;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-position:relative;
-overflow:hidden;
-text-align:center;
-padding:20px
+height:210px;display:flex;flex-direction:column;
+justify-content:center;align-items:center;position:relative;
+overflow:hidden;text-align:center;padding:20px
 }
-
 .projeto-visual:before{
-content:"";
-position:absolute;
-width:180px;height:180px;
-border-radius:50%;
-filter:blur(75px);
-opacity:.5
+content:"";position:absolute;width:180px;height:180px;
+border-radius:50%;filter:blur(75px);opacity:.5
 }
-
-.nara-visual{
-background:linear-gradient(135deg,#25162b,#100d18 65%,#39203b)
-}
+.nara-visual{background:linear-gradient(135deg,#25162b,#100d18 65%,#39203b)}
 .nara-visual:before{background:#db9cc3}
-
-.rayssa-visual{
-background:linear-gradient(135deg,#30152e,#130d20 65%,#51254d)
-}
+.rayssa-visual{background:linear-gradient(135deg,#30152e,#130d20 65%,#51254d)}
 .rayssa-visual:before{background:#c15ebd}
+.films-visual{background:linear-gradient(135deg,#101b30,#090d19 65%,#243b61)}
+.films-visual:before{background:#518edb}
+.pizza-visual{background:linear-gradient(135deg,#351a13,#160d0a 65%,#592c1c)}
+.pizza-visual:before{background:#e58b42}
 
 .visual-conteudo{position:relative;z-index:1}
-.visual-conteudo .simbolo{
-font-size:43px;
-display:block;
-margin-bottom:12px
-}
-.visual-conteudo strong{
-font-size:25px;
-letter-spacing:2px;
-display:block
-}
-.visual-conteudo small{
-display:block;
-font-size:10px;
-letter-spacing:3px;
-margin-top:8px;
-color:#e4c9ed
-}
+.visual-conteudo .simbolo{font-size:43px;display:block;margin-bottom:12px}
+.visual-conteudo strong{font-size:25px;letter-spacing:2px;display:block}
+.visual-conteudo small{display:block;font-size:10px;letter-spacing:3px;margin-top:8px;color:#e4c9ed}
 
 .projeto-info{padding:24px}
 .projeto-info h3{font-size:21px;margin-bottom:10px}
-.projeto-info p{
-color:#b9adc9;
-font-size:14px;
-line-height:1.7;
-min-height:70px
-}
-
+.projeto-info p{color:#b9adc9;font-size:14px;line-height:1.7;min-height:70px}
 .projeto-tag{
-display:inline-block;
-font-size:11px;
-color:#d4a6ff;
-background:#251432;
-border:1px solid #573078;
-padding:6px 10px;
-border-radius:20px;
-margin-bottom:14px
+display:inline-block;font-size:11px;color:#d4a6ff;
+background:#251432;border:1px solid #573078;
+padding:6px 10px;border-radius:20px;margin-bottom:14px
 }
-
 .projeto-link{
-display:flex;
-justify-content:center;
-align-items:center;
-width:100%;
-padding:13px;
-border-radius:8px;
-background:#21132f;
-border:1px solid #7540a5;
-color:#d8a8ff;
-text-decoration:none;
-font-weight:bold;
-font-size:13px;
-margin-top:20px;
-transition:.3s
+display:flex;justify-content:center;align-items:center;width:100%;
+padding:13px;border-radius:8px;background:#21132f;
+border:1px solid #7540a5;color:#d8a8ff;text-decoration:none;
+font-weight:bold;font-size:13px;margin-top:20px;transition:.3s
 }
 .projeto-link:hover{background:#7032a8;color:white}
-
 .portfolio-final{
-text-align:center;
-margin-top:35px;
-padding:30px;
+text-align:center;margin-top:35px;padding:30px;
 background:linear-gradient(120deg,#1b1028,#100d1b);
-border:1px solid #542878;
-border-radius:15px
+border:1px solid #542878;border-radius:15px
 }
 .portfolio-final p{color:#b9adc9;line-height:1.7}
 
-/* PREÇOS E CONTEÚDO */
+/* PREÇOS */
 .preco{color:white;font-size:25px;font-weight:bold;margin:18px 0 5px}
 .preco small{color:#a99ab9;font-size:13px;font-weight:normal}
 .lista{list-style:none;margin-top:17px}
-.lista li{color:#c9bfd5;margin:10px 0;font-size:14px}
-.lista li::before{content:"✓ ";color:#c084fc}
-
+.lista li{color:#c9bfd5;margin:10px 0;font-size:14px;line-height:1.5}
+.lista li:before{content:"✓ ";color:#c084fc}
 .bloco{
 background:linear-gradient(120deg,#1b1028,#100d1b);
-border:1px solid #542878;
-border-radius:14px;
-padding:30px;
-margin-top:30px
+border:1px solid #542878;border-radius:14px;padding:30px;margin-top:30px
 }
 .bloco h2{margin-bottom:12px;color:#c084fc}
 .bloco p{color:#c3b8d1;line-height:1.7}
 
+/* SERVIÇOS MENSAIS */
+.plano-destaque{border-color:#9554d0;background:linear-gradient(145deg,#21132f,#100d1b)}
+.plano-destaque .preco{color:#d8a8ff}
+
 /* INSTAGRAM */
 .instagram{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-flex-wrap:wrap;
-background:linear-gradient(120deg,#21132f,#100d1b);
-border:1px solid #66338d;
-border-radius:15px;
-padding:24px;
-margin-top:30px
+display:flex;align-items:center;justify-content:space-between;
+gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,#21132f,#100d1b);
+border:1px solid #66338d;border-radius:15px;padding:24px;margin-top:30px
 }
-
 .instagram-info{display:flex;align-items:center;gap:15px}
 .instagram-icone{
-width:48px;height:48px;
-display:grid;place-items:center;
-font-size:25px;
-border-radius:13px;
+width:48px;height:48px;display:grid;place-items:center;
+font-size:25px;border-radius:13px;
 background:linear-gradient(135deg,#8535ad,#d34e8c,#f5a04c)
 }
 .instagram-info h3{font-size:17px}
 .instagram-info p{color:#b9adc9;font-size:13px;margin-top:5px}
-
 .instagram a{
-background:#8b5cf6;
-padding:12px 18px;
-border-radius:8px;
-text-decoration:none;
-font-size:13px;
-font-weight:bold
+background:#8b5cf6;padding:12px 18px;border-radius:8px;
+text-decoration:none;font-size:13px;font-weight:bold
 }
 
 /* FORMULÁRIO */
 form{max-width:600px;display:grid;gap:15px}
 input,textarea,select{
-width:100%;
-padding:14px;
-border-radius:8px;
-border:1px solid #49305f;
-background:#100d1b;
-color:white;
-outline:none
+width:100%;padding:14px;border-radius:8px;
+border:1px solid #49305f;background:#100d1b;color:white;outline:none
 }
 input:focus,textarea:focus,select:focus{border-color:#a855f7}
 textarea{min-height:120px;resize:vertical}
 form .botao{margin-top:0}
+.aviso{font-size:12px;color:#9585a5;line-height:1.6}
 
 footer{
-text-align:center;
-padding:30px 15px;
-color:#8f829e;
-border-top:1px solid #382052;
-font-size:13px;
-line-height:2
+text-align:center;padding:30px 15px;color:#8f829e;
+border-top:1px solid #382052;font-size:13px;line-height:2
 }
 footer a{color:#c084fc;text-decoration:none}
-
-/* BOTÃO FLUTUANTE */
 .whatsapp-flutuante{
-position:fixed;
-right:20px;
-bottom:20px;
-z-index:90;
-width:55px;
-height:55px;
-border-radius:50%;
-display:grid;
-place-items:center;
-background:#25d366;
-color:white;
-font-size:25px;
-text-decoration:none;
-box-shadow:0 5px 25px #25d36655;
-transition:.3s
+position:fixed;right:20px;bottom:20px;z-index:90;
+width:55px;height:55px;border-radius:50%;display:grid;
+place-items:center;background:#25d366;color:white;font-size:25px;
+text-decoration:none;box-shadow:0 5px 25px #25d36655;transition:.3s
 }
 .whatsapp-flutuante:hover{transform:scale(1.1)}
 
-/* RESPONSIVIDADE */
 @media(max-width:700px){
-header{
-justify-content:center;
-padding:10px 4%;
-gap:10px
-}
-
-.logo-marca{
-width:41px;
-height:41px;
-font-size:25px;
-border-radius:11px
-}
-
+header{justify-content:center;padding:10px 4%;gap:10px}
+.logo-marca{width:41px;height:41px;font-size:25px;border-radius:11px}
 .logo-texto strong{font-size:20px}
 .logo-texto small{font-size:7px;letter-spacing:2px}
-
 nav{justify-content:center;gap:4px}
 .aba{padding:9px 10px;font-size:12px}
-
 main{padding:30px 5%}
 .hero{padding:65px 5px}
 .hero p{font-size:15px}
@@ -485,20 +248,14 @@ main{padding:30px 5%}
 .instagram{align-items:flex-start}
 .instagram a{width:100%;text-align:center}
 }
-
 @media(max-width:360px){
 .logo{gap:8px}
 .logo-marca{width:37px;height:37px;font-size:23px}
 .logo-texto strong{font-size:18px}
 .logo-texto small{font-size:6px;letter-spacing:1.5px}
 }
-
 @media(prefers-reduced-motion:reduce){
-*,*::before,*::after{
-scroll-behavior:auto!important;
-animation:none!important;
-transition:none!important
-}
+*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
 </style>
 </head>
@@ -506,8 +263,6 @@ transition:none!important
 <body>
 
 <header>
-
-<!-- LOGO NOVA: NÃO DEPENDE DE IMAGEM -->
 <a href="#inicio" class="logo" aria-label="TechNova - Página inicial">
 <div class="logo-marca">N</div>
 <div class="logo-texto">
@@ -528,11 +283,12 @@ transition:none!important
 
 <main>
 
+<!-- INÍCIO -->
 <section class="pagina ativa" id="inicio">
 <div class="hero">
-<span class="tag">TECNOLOGIA • DESIGN • RESULTADOS</span>
+<span class="tag">TECNOLOGIA • DESIGN • CRESCIMENTO</span>
 <h1>Sua marca merece uma presença <span>digital extraordinária.</span></h1>
-<p>Criamos experiências digitais modernas e profissionais para transformar ideias em sites que valorizam sua marca e apresentam seu negócio ao mundo.</p>
+<p>Desenvolvemos sites profissionais, gerenciamos redes sociais e fortalecemos a presença digital de empresas que desejam crescer e conquistar novos clientes.</p>
 <button class="botao" data-go="portfolio">Conhecer projetos ↗</button>
 <br>
 <button class="botao-secundario" data-go="contato">Solicitar orçamento</button>
@@ -542,7 +298,7 @@ transition:none!important
 <div class="card">
 <div class="icone">✦</div>
 <h3>Design exclusivo</h3>
-<p>Identidade visual personalizada para destacar seu negócio e transmitir profissionalismo.</p>
+<p>Identidades digitais personalizadas para valorizar sua marca e transmitir profissionalismo.</p>
 </div>
 <div class="card">
 <div class="icone">▣</div>
@@ -551,78 +307,98 @@ transition:none!important
 </div>
 <div class="card">
 <div class="icone">↗</div>
-<h3>Presença digital</h3>
-<p>Apresente seus serviços, fortaleça sua marca e facilite o contato com seus clientes.</p>
+<h3>Marketing digital</h3>
+<p>Estratégias para fortalecer sua presença nas redes sociais e nos mecanismos de busca.</p>
 </div>
 </div>
 
 <div class="bloco" style="text-align:center">
-<h2>Projetos que transformam ideias em realidade.</h2>
-<p>Conheça alguns dos trabalhos desenvolvidos pela TechNova.</p>
-<button class="botao" data-go="portfolio">Explorar portfólio</button>
+<h2>Seu negócio merece ser encontrado.</h2>
+<p>Da criação do seu site ao posicionamento digital da sua empresa, a TechNova ajuda sua marca a dar o próximo passo.</p>
+<button class="botao" data-go="servicos">Conhecer soluções</button>
 </div>
 </section>
 
+<!-- SERVIÇOS -->
 <section class="pagina" id="servicos">
-<h2 class="titulo">Nossos <span class="destaque">serviços</span></h2>
-<p class="subtitulo">Soluções digitais pensadas para diferentes tipos de negócio.</p>
+<h2 class="titulo">Nossas <span class="destaque">soluções digitais</span></h2>
+<p class="subtitulo">Serviços para desenvolver, divulgar e fortalecer a presença digital do seu negócio.</p>
 
 <div class="grade">
-<div class="card"><div class="icone">◈</div><h3>Landing pages</h3><p>Páginas de apresentação focadas em divulgar um produto ou serviço.</p></div>
-<div class="card"><div class="icone">▤</div><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços e informações de contato.</p></div>
+<div class="card"><div class="icone">◈</div><h3>Landing pages</h3><p>Páginas estratégicas para apresentar produtos, serviços e campanhas comerciais.</p></div>
+<div class="card"><div class="icone">▤</div><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços e informações de contato profissionalmente.</p></div>
 <div class="card"><div class="icone">✂</div><h3>Sites para barbearias</h3><p>Divulgação de cortes, preços, localização e agendamento.</p></div>
 <div class="card"><div class="icone">♨</div><h3>Sites para restaurantes</h3><p>Cardápio digital, fotos, localização e pedidos por WhatsApp.</p></div>
 <div class="card"><div class="icone">✿</div><h3>Sites para salões</h3><p>Galeria de trabalhos, serviços e solicitação de horários.</p></div>
-<div class="card"><div class="icone">⚙</div><h3>Sites para oficinas</h3><p>Apresentação de serviços e pedidos de orçamento.</p></div>
+<div class="card"><div class="icone">⚙</div><h3>Sites para oficinas</h3><p>Apresentação de serviços e solicitações de orçamento.</p></div>
 <div class="card"><div class="icone">▣</div><h3>Lojas virtuais</h3><p>Catálogo de produtos, categorias e opções de compra.</p></div>
-<div class="card"><div class="icone">✧</div><h3>Portfólios</h3><p>Apresente seus trabalhos, habilidades e experiência profissional.</p></div>
+<div class="card"><div class="icone">✧</div><h3>Portfólios profissionais</h3><p>Apresente trabalhos, habilidades e experiência profissional.</p></div>
+<div class="card plano-destaque"><div class="icone">◎</div><h3>Gestão de Instagram</h3><p>Planejamento e organização da presença da sua empresa no Instagram, com suporte à produção e publicação de conteúdo.</p><div class="preco">R$ 200 <small>/mês</small></div></div>
+<div class="card plano-destaque"><div class="icone">📍</div><h3>Presença no Google Maps</h3><p>Implantação e configuração do Perfil da Empresa no Google, com dados comerciais, categorias, localização e informações para pesquisas locais.</p><div class="preco">R$ 300 <small>/projeto</small></div></div>
 </div>
 
 <div class="bloco">
-<h2>Seu projeto começa com uma ideia.</h2>
-<p>Conte o que você precisa e vamos encontrar uma solução digital adequada ao seu negócio.</p>
-<button class="botao" data-go="contato">Começar meu projeto</button>
+<h2>Uma presença digital completa.</h2>
+<p>Podemos desenvolver seu site, estruturar sua presença no Google e ajudar a organizar a comunicação da sua empresa nas redes sociais.</p>
+<button class="botao" data-go="contato">Solicitar atendimento</button>
 </div>
 </section>
 
+<!-- PORTFÓLIO -->
 <section class="pagina" id="portfolio">
 <div class="portfolio-intro">
 <span class="tag">PORTFÓLIO TECHNOVA</span>
 <h2 class="titulo">Projetos <span class="destaque">realizados.</span></h2>
-<p>Mais do que sites, desenvolvemos experiências digitais personalizadas para valorizar negócios e profissionais.</p>
+<p>Conheça alguns dos projetos desenvolvidos pela TechNova para diferentes segmentos e necessidades.</p>
 </div>
 
 <div class="projetos">
 
 <article class="projeto">
 <div class="projeto-visual nara-visual">
-<div class="visual-conteudo">
-<span class="simbolo">✦</span>
-<strong>NARA</strong>
-<small>CABELOS</small>
-</div>
+<div class="visual-conteudo"><span class="simbolo">✦</span><strong>NARA</strong><small>CABELOS</small></div>
 </div>
 <div class="projeto-info">
 <span class="projeto-tag">BELEZA • CABELOS</span>
 <h3>Nara Cabelos</h3>
-<p>Projeto digital para apresentar o trabalho, os serviços e a identidade de um negócio do segmento de beleza.</p>
+<p>Site para apresentação de serviços de beleza, identidade visual e informações de atendimento.</p>
 <a class="projeto-link" href="https://salao-nara.onrender.com/" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
 </div>
 </article>
 
 <article class="projeto">
 <div class="projeto-visual rayssa-visual">
-<div class="visual-conteudo">
-<span class="simbolo">✿</span>
-<strong>RAYSSA</strong>
-<small>NAILS STUDIO</small>
-</div>
+<div class="visual-conteudo"><span class="simbolo">✿</span><strong>RAYSSA</strong><small>NAILS STUDIO</small></div>
 </div>
 <div class="projeto-info">
 <span class="projeto-tag">BELEZA • NAIL DESIGN</span>
 <h3>Rayssa Nails Studio</h3>
-<p>Site personalizado para um estúdio de unhas, com apresentação dos serviços e identidade visual delicada.</p>
+<p>Site personalizado para um estúdio de unhas, com apresentação de serviços e identidade visual delicada.</p>
 <a class="projeto-link" href="https://rayssa-nails.onrender.com" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
+</div>
+</article>
+
+<article class="projeto">
+<div class="projeto-visual films-visual">
+<div class="visual-conteudo"><span class="simbolo">🎬</span><strong>ARRAUJO</strong><small>FILMS • AUDIOVISUAL</small></div>
+</div>
+<div class="projeto-info">
+<span class="projeto-tag">FOTOGRAFIA • AUDIOVISUAL</span>
+<h3>Arraújo Films</h3>
+<p>Projeto digital voltado à apresentação de trabalhos fotográficos e audiovisuais, valorizando a identidade e o portfólio profissional.</p>
+<a class="projeto-link" href="https://arraujofilms.onrender.com/" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
+</div>
+</article>
+
+<article class="projeto">
+<div class="projeto-visual pizza-visual">
+<div class="visual-conteudo"><span class="simbolo">🍕</span><strong>DE LA CRUZ</strong><small>PIZZARIA</small></div>
+</div>
+<div class="projeto-info">
+<span class="projeto-tag">GASTRONOMIA • PIZZARIA</span>
+<h3>De La Cruz Pizzas</h3>
+<p>Cardápio digital para pizzaria, com organização de produtos, categorias e experiência de navegação para clientes.</p>
+<a class="projeto-link" href="https://delacruz-pizzas.onrender.com" target="_blank" rel="noopener noreferrer">VISITAR PROJETO ↗</a>
 </div>
 </article>
 
@@ -630,24 +406,68 @@ transition:none!important
 
 <div class="portfolio-final">
 <h2>Seu negócio pode ser nosso próximo projeto.</h2>
-<p>Vamos desenvolver um site com a identidade da sua marca?</p>
-<button class="botao" data-go="contato">Solicitar meu site ↗</button>
+<p>Vamos desenvolver uma solução digital com a identidade da sua marca?</p>
+<button class="botao" data-go="contato">Solicitar meu projeto ↗</button>
 </div>
 </section>
 
+<!-- PREÇOS -->
 <section class="pagina" id="precos">
-<h2 class="titulo">Planos e <span class="destaque">preços</span></h2>
-<p class="subtitulo">Valores iniciais para projetos personalizados.</p>
+<h2 class="titulo">Planos e <span class="destaque">investimento</span></h2>
+<p class="subtitulo">Soluções digitais com valores iniciais transparentes.</p>
+
+<h3 class="destaque" style="margin:25px 0 18px">Desenvolvimento de sites</h3>
 
 <div class="grade">
 <div class="card"><h3>Landing page</h3><p>Página única de apresentação.</p><div class="preco">R$ 100–150</div><ul class="lista"><li>Design personalizado</li><li>Adaptação para celular</li><li>Botão de contato</li></ul></div>
+
 <div class="card"><h3>Site institucional</h3><p>Presença digital para empresas.</p><div class="preco">R$ 150–300</div><ul class="lista"><li>Até 4 seções</li><li>Apresentação da empresa</li><li>Contato e localização</li></ul></div>
+
 <div class="card"><h3>Barbearia</h3><p>Site para barbearias e barbeiros.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Lista de serviços</li><li>Tabela de preços</li><li>Agendamento por WhatsApp</li></ul></div>
+
 <div class="card"><h3>Restaurante</h3><p>Apresente seu cardápio online.</p><div class="preco">R$ 350–400</div><ul class="lista"><li>Cardápio digital</li><li>Fotos dos produtos</li><li>Pedidos por WhatsApp</li></ul></div>
+
 <div class="card"><h3>Salão de beleza</h3><p>Divulgue seus serviços.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Galeria de fotos</li><li>Lista de serviços</li><li>Agendamento</li></ul></div>
+
 <div class="card"><h3>Oficina</h3><p>Site para oficinas e mecânicos.</p><div class="preco">R$ 200–400</div><ul class="lista"><li>Serviços oferecidos</li><li>Localização</li><li>Pedido de orçamento</li></ul></div>
+
 <div class="card"><h3>Loja virtual</h3><p>Catálogo digital para produtos.</p><div class="preco">R$ 400–600</div><ul class="lista"><li>Vitrine de produtos</li><li>Categorias</li><li>Contato para compras</li></ul></div>
-<div class="card"><h3>Portfólio</h3><p>Apresente seus projetos.</p><div class="preco">R$ 150–200</div><ul class="lista"><li>Apresentação pessoal</li><li>Galeria de projetos</li><li>Contato profissional</li></ul></div>
+
+<div class="card"><h3>Portfólio</h3><p>Apresente seus projetos.</p><div class="preco">R$ 150–200</div><ul class="lista"><li>Apresentação profissional</li><li>Galeria de projetos</li><li>Contato</li></ul></div>
+</div>
+
+<h3 class="destaque" style="margin:40px 0 18px">Marketing e posicionamento digital</h3>
+
+<div class="grade">
+<div class="card plano-destaque">
+<div class="icone">◎</div>
+<h3>Gestão de Instagram</h3>
+<p>Organização e gestão da presença digital da empresa no Instagram.</p>
+<div class="preco">R$ 200 <small>/mês</small></div>
+<ul class="lista">
+<li>Planejamento de conteúdo</li>
+<li>Organização do perfil</li>
+<li>Planejamento de publicações</li>
+<li>Suporte à produção de conteúdo</li>
+<li>Acompanhamento da presença digital</li>
+</ul>
+<button class="botao" data-service="Gestão de Instagram">Contratar serviço ↗</button>
+</div>
+
+<div class="card plano-destaque">
+<div class="icone">📍</div>
+<h3>Implantação no Google Maps</h3>
+<p>Configuração e otimização inicial do Perfil da Empresa no Google.</p>
+<div class="preco">R$ 300 <small>/projeto</small></div>
+<ul class="lista">
+<li>Configuração do perfil comercial</li>
+<li>Cadastro de endereço e localização</li>
+<li>Definição de categorias comerciais</li>
+<li>Cadastro de horários e contatos</li>
+<li>Orientação para verificação do perfil</li>
+</ul>
+<button class="botao" data-service="Implantação e otimização do Perfil da Empresa no Google">Contratar serviço ↗</button>
+</div>
 </div>
 
 <div class="bloco">
@@ -659,75 +479,78 @@ transition:none!important
 <li>Integração com WhatsApp: R$ 30–50</li>
 <li>Atualizações mensais: R$ 50–110</li>
 <li>Manutenção mensal: R$ 80–120</li>
+<li>observação: Condições dos serviços digitais
+
+Gestão de Instagram: serviço contratado mensalmente, com limite de até 8 publicações por mês, incluindo planejamento, criação de artes simples, legendas e organização do conteúdo. Serviços adicionais, como captação presencial, anúncios e atendimento de mensagens, serão orçados separadamente.
+
+Perfil da Empresa no Google: serviço de implantação e configuração inicial, com pagamento único de R$ 300. A conclusão depende dos procedimentos de verificação e aprovação do Google, não havendo garantia de posicionamento específico nas pesquisas.
+
+Condições gerais: os materiais, informações e acessos necessários deverão ser fornecidos pelo cliente. Qualquer atividade não descrita no escopo contratado poderá ser negociada separadamente.</li>
 </ul>
 </div>
 
 <p class="subtitulo" style="margin-top:20px">
-Os valores são estimativas iniciais. O orçamento final depende da quantidade de páginas, funcionalidades e complexidade do projeto. Domínio, hospedagem e serviços pagos podem ter custos separados.
+Os valores são estimativas iniciais. O orçamento final depende da complexidade e das necessidades de cada projeto. Domínio, hospedagem, anúncios e serviços de terceiros podem ter custos separados. A gestão de Instagram e a implantação no Google possuem escopos definidos no orçamento.
 </p>
 </section>
 
+<!-- SOBRE -->
 <section class="pagina" id="sobre">
 <h2 class="titulo">Sobre a <span class="destaque">TechNova</span></h2>
 
 <div class="bloco">
 <h2>Transformando ideias em presença digital.</h2>
-<p>A TechNova é uma marca de criação de sites com foco em soluções digitais acessíveis para pequenos negócios e profissionais. Nosso objetivo é desenvolver páginas modernas, organizadas e adaptadas às necessidades de cada projeto.</p>
+<p>A TechNova é uma marca de soluções digitais focada no desenvolvimento de sites, gestão de redes sociais e posicionamento digital para pequenos negócios e profissionais. Nosso objetivo é oferecer soluções modernas, funcionais e acessíveis, ajudando empresas a fortalecer sua presença no ambiente digital.</p>
 </div>
 
 <div class="grade" style="margin-top:20px">
-<div class="card"><h3>Nosso foco</h3><p>Design, funcionalidade e boa experiência em dispositivos móveis.</p></div>
-<div class="card"><h3>Nossa proposta</h3><p>Facilitar a entrada de pequenos negócios no ambiente digital.</p></div>
+<div class="card"><h3>Nosso foco</h3><p>Design, funcionalidade, experiência mobile e presença digital.</p></div>
+<div class="card"><h3>Nossa proposta</h3><p>Facilitar a entrada e o crescimento de pequenos negócios no ambiente digital.</p></div>
 </div>
 
 <div class="instagram">
 <div class="instagram-info">
 <div class="instagram-icone">◎</div>
-<div>
-<h3>Conheça a TechNova no Instagram</h3>
-<p>@techn.ovas • Acompanhe nossos projetos</p>
-</div>
+<div><h3>Conheça a TechNova no Instagram</h3><p>@techn.ovas • Acompanhe nossos projetos</p></div>
 </div>
 <a href="https://www.instagram.com/techn.ovas?hvrq=N24xd3ZyeXltZ2Zj" target="_blank" rel="noopener noreferrer">SEGUIR NO INSTAGRAM ↗</a>
 </div>
 </section>
 
+<!-- CONTATO -->
 <section class="pagina" id="contato">
-<h2 class="titulo">Vamos criar seu <span class="destaque">site?</span></h2>
-<p class="subtitulo">Conte um pouco sobre o projeto que você deseja desenvolver.</p>
+<h2 class="titulo">Vamos criar seu <span class="destaque">próximo projeto?</span></h2>
+<p class="subtitulo">Preencha as informações abaixo e receba atendimento personalizado.</p>
 
 <form id="formContato">
 <input type="text" id="nome" placeholder="Seu nome" required>
 <input type="email" id="email" placeholder="Seu e-mail" required>
+<input type="text" id="empresa" placeholder="Nome da empresa ou estabelecimento">
 
 <select id="projeto" required>
-<option value="">Selecione o tipo de projeto</option>
+<option value="">Qual serviço você deseja?</option>
 <option>Landing page</option>
 <option>Site institucional</option>
-<option>Barbearia</option>
-<option>Restaurante</option>
-<option>Salão de beleza</option>
-<option>Oficina</option>
+<option>Site para barbearia</option>
+<option>Site para restaurante</option>
+<option>Site para salão de beleza</option>
+<option>Site para oficina</option>
 <option>Loja virtual</option>
-<option>Portfólio</option>
-<option>Outro</option>
+<option>Portfólio profissional</option>
+<option>Gestão de Instagram</option>
+<option>Implantação e otimização do Perfil da Empresa no Google</option>
+<option>Outro serviço</option>
 </select>
 
-<textarea id="mensagem" placeholder="Descreva o que você precisa..." required></textarea>
-<button class="botao" type="submit">Solicitar orçamento ↗</button>
+<textarea id="mensagem" placeholder="Conte um pouco sobre o que você precisa..." required></textarea>
+<button class="botao" type="submit">Solicitar orçamento pelo WhatsApp ↗</button>
+<p class="aviso">Ao continuar, o WhatsApp será aberto com sua solicitação preenchida para que você possa revisar e enviar.</p>
 </form>
-
-<p class="subtitulo" style="margin-top:20px">
-Você poderá revisar a mensagem antes de enviá-la pelo WhatsApp.
-</p>
 
 <div class="instagram">
 <div class="instagram-info">
 <div class="instagram-icone">◎</div>
-<div>
-<h3>Instagram TechNova</h3>
-<p>@techn.ovas</p>
-</div>
+<div><h3>Instagram TechNova</h3><p>@techn.ovas</p></div>
 </div>
 <a href="https://www.instagram.com/techn.ovas?hvrq=N24xd3ZyeXltZ2Zj" target="_blank" rel="noopener noreferrer">VISITAR INSTAGRAM ↗</a>
 </div>
@@ -736,18 +559,14 @@ Você poderá revisar a mensagem antes de enviá-la pelo WhatsApp.
 </main>
 
 <footer>
-<strong>TechNova</strong> — Criação de sites e soluções digitais.
+<strong>TechNova</strong> — Desenvolvimento e soluções digitais.
 <br>
 <a href="https://www.instagram.com/techn.ovas?hvrq=N24xd3ZyeXltZ2Zj" target="_blank" rel="noopener noreferrer">@techn.ovas</a>
 <br>
 © 2026 TechNova. Todos os direitos reservados.
 </footer>
 
-<a class="whatsapp-flutuante"
-href="https://wa.me/556294672128"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Falar com a TechNova pelo WhatsApp">✆</a>
+<a class="whatsapp-flutuante" href="https://wa.me/556294672128" target="_blank" rel="noopener noreferrer" aria-label="Falar com a TechNova pelo WhatsApp">✆</a>
 
 <script src="script.js"></script>
 </body>
