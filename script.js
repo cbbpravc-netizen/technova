@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
 
   const abas = document.querySelectorAll(".aba");
@@ -44,13 +43,34 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Navegação pelo histórico
+  // Histórico de navegação
   window.addEventListener("popstate", () => {
     abrirPagina(location.hash.slice(1) || "inicio", false);
   });
 
   // Abre a página indicada na URL
   abrirPagina(location.hash.slice(1) || "inicio", false);
+
+  // Botões de contratação dos serviços
+  document.querySelectorAll("[data-service]").forEach(botao => {
+    botao.addEventListener("click", () => {
+      const servico = botao.dataset.service;
+
+      abrirPagina("contato");
+
+      const seletor = document.getElementById("projeto");
+
+      if (seletor) {
+        const opcao = Array.from(seletor.options).find(
+          item => item.textContent.trim() === servico
+        );
+
+        if (opcao) {
+          seletor.value = opcao.value;
+        }
+      }
+    });
+  });
 
   // Formulário de orçamento pelo WhatsApp
   const form = document.getElementById("formContato");
@@ -61,20 +81,38 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const nome = document.getElementById("nome").value.trim();
       const email = document.getElementById("email").value.trim();
+      const empresa = document.getElementById("empresa").value.trim();
       const projeto = document.getElementById("projeto").value;
       const mensagem = document.getElementById("mensagem").value.trim();
 
       if (!nome || !email || !projeto || !mensagem) {
-        alert("Preencha todos os campos.");
+        alert("Por favor, preencha todos os campos obrigatórios.");
         return;
       }
 
-      const texto = `Olá! Gostaria de solicitar um orçamento pela TechNova.
+      const texto =
+`Olá! Tudo bem? Gostaria de solicitar um orçamento com a TechNova.
 
-Nome: ${nome}
-E-mail: ${email}
-Projeto: ${projeto}
-Descrição: ${mensagem}`;
+━━━━━━━━━━━━━━━━━━
+📋 SOLICITAÇÃO DE ORÇAMENTO
+━━━━━━━━━━━━━━━━━━
+
+👤 Nome: ${nome}
+📧 E-mail: ${email}
+🏢 Empresa: ${empresa || "Não informado"}
+
+💼 Serviço desejado:
+${projeto}
+
+📝 Sobre meu projeto:
+${mensagem}
+
+━━━━━━━━━━━━━━━━━━
+
+Gostaria de receber mais informações sobre valores, prazos e como podemos dar início ao projeto.
+
+Aguardo o retorno!
+Obrigado(a) pela atenção.`;
 
       const link = "https://wa.me/556294672128?text=" +
         encodeURIComponent(texto);
