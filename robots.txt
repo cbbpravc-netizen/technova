@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://technova-ds9g.onrender.com/sitemap.xml
